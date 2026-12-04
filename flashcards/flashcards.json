@@ -1,0 +1,3002 @@
+[
+  {
+    "id": 1,
+    "domain": "reading_part_1_multiple_choice_cloze",
+    "front": "C2 choice: Complete the sentence with the precise expression. The mediator ___ years of field experience to bear on the dispute.",
+    "back": "brought. bring something to bear means apply a resource or influence effectively."
+  },
+  {
+    "id": 2,
+    "domain": "reading_part_1_multiple_choice_cloze",
+    "front": "C2 choice: Complete the sentence with the precise expression. The newly released correspondence ___ the historian's interpretation.",
+    "back": "lends credence to. lend credence to means make a claim seem more believable."
+  },
+  {
+    "id": 3,
+    "domain": "reading_part_1_multiple_choice_cloze",
+    "front": "C2 choice: Complete the sentence with the precise expression. A flaw in the sampling method ___ the study's broad conclusion.",
+    "back": "calls into question. call into question means create serious doubt about validity."
+  },
+  {
+    "id": 4,
+    "domain": "reading_part_1_multiple_choice_cloze",
+    "front": "C2 choice: Complete the sentence with the precise expression. The abrupt policy reversal may ___ legal challenges from affected firms.",
+    "back": "give rise to. give rise to means cause something to emerge or occur."
+  },
+  {
+    "id": 5,
+    "domain": "reading_part_1_multiple_choice_cloze",
+    "front": "C2 choice: Complete the sentence with the precise expression. The pilot agreement could ___ a wider settlement next spring.",
+    "back": "pave the way for. pave the way for means create conditions that allow later progress."
+  },
+  {
+    "id": 6,
+    "domain": "reading_part_1_multiple_choice_cloze",
+    "front": "C2 choice: Complete the sentence with the precise expression. Despite its ambition, the proposal ___ the safeguards residents expected.",
+    "back": "falls short of. fall short of means fail to reach a required standard."
+  },
+  {
+    "id": 7,
+    "domain": "reading_part_1_multiple_choice_cloze",
+    "front": "C2 choice: Complete the sentence with the precise expression. The pattern observed in cities may not ___ remote communities.",
+    "back": "hold true for. hold true for means remain valid or applicable in a case."
+  },
+  {
+    "id": 8,
+    "domain": "reading_part_1_multiple_choice_cloze",
+    "front": "C2 choice: Complete the sentence with the precise expression. Several reviewers ___ the author's treatment of conflicting evidence.",
+    "back": "take issue with. take issue with means object to a specific claim or approach."
+  },
+  {
+    "id": 9,
+    "domain": "reading_part_1_multiple_choice_cloze",
+    "front": "C2 choice: Complete the sentence with the precise expression. The judgement ___ an honest error and deliberate deception.",
+    "back": "draws a distinction between. draw a distinction between means identify a meaningful difference."
+  },
+  {
+    "id": 10,
+    "domain": "reading_part_1_multiple_choice_cloze",
+    "front": "C2 choice: Complete the sentence with the precise expression. The rules must ___ public access and individual privacy.",
+    "back": "strike a balance between. strike a balance between means satisfy competing needs proportionately."
+  },
+  {
+    "id": 11,
+    "domain": "reading_part_1_multiple_choice_cloze",
+    "front": "C2 choice: Complete the sentence with the precise expression. Editors should ___ when a claim rests on preliminary findings.",
+    "back": "exercise restraint. exercise restraint means avoid acting or speaking more strongly than justified."
+  },
+  {
+    "id": 12,
+    "domain": "reading_part_1_multiple_choice_cloze",
+    "front": "C2 choice: Complete the sentence with the precise expression. A coalition of local groups plans to ___ the planning decision.",
+    "back": "mount a challenge to. mount a challenge to means organise a serious attempt to oppose something."
+  },
+  {
+    "id": 13,
+    "domain": "reading_part_1_multiple_choice_cloze",
+    "front": "C2 choice: Complete the sentence with the precise expression. The panel failed to ___ on the meaning of the final clause.",
+    "back": "reach a consensus. reach a consensus means arrive at general agreement after discussion."
+  },
+  {
+    "id": 14,
+    "domain": "reading_part_1_multiple_choice_cloze",
+    "front": "C2 choice: Complete the sentence with the precise expression. Allowing the exception could ___ that later applicants invoke.",
+    "back": "set a precedent. set a precedent means establish an example guiding future decisions."
+  },
+  {
+    "id": 15,
+    "domain": "reading_part_1_multiple_choice_cloze",
+    "front": "C2 choice: Complete the sentence with the precise expression. The archive's discovery ___ renewed research into the period.",
+    "back": "served as a catalyst for. serve as a catalyst for means prompt or accelerate significant change."
+  },
+  {
+    "id": 16,
+    "domain": "reading_part_1_multiple_choice_cloze",
+    "front": "C2 choice: Complete the sentence with the precise expression. The charity's accounting practices ___ after the audit was published.",
+    "back": "came under scrutiny. come under scrutiny means become the subject of close critical examination."
+  },
+  {
+    "id": 17,
+    "domain": "reading_part_1_multiple_choice_cloze",
+    "front": "C2 choice: Complete the sentence with the precise expression. The alternative explanation ___ once fresh data became available.",
+    "back": "gained traction. gain traction means begin to attract support or acceptance."
+  },
+  {
+    "id": 18,
+    "domain": "reading_part_1_multiple_choice_cloze",
+    "front": "C2 choice: Complete the sentence with the precise expression. In an emergency, immediate safety may ___ procedural convenience.",
+    "back": "take precedence over. take precedence over means have greater priority than something else."
+  },
+  {
+    "id": 19,
+    "domain": "reading_part_1_multiple_choice_cloze",
+    "front": "C2 choice: Complete the sentence with the precise expression. The report ___ short-term savings while ignoring future costs.",
+    "back": "places undue emphasis on. place undue emphasis on means give something more importance than it deserves."
+  },
+  {
+    "id": 20,
+    "domain": "reading_part_1_multiple_choice_cloze",
+    "front": "C2 choice: Complete the sentence with the precise expression. Two inconsistent dates ___ the witness's reconstruction of events.",
+    "back": "cast doubt on. cast doubt on means make an account seem less certain or reliable."
+  },
+  {
+    "id": 21,
+    "domain": "reading_part_1_multiple_choice_cloze",
+    "front": "C2 choice: Complete the sentence with the precise expression. It ___ that a narrower claim requires less extensive evidence.",
+    "back": "stands to reason. stand to reason means follow logically from known facts."
+  },
+  {
+    "id": 22,
+    "domain": "reading_part_1_multiple_choice_cloze",
+    "front": "C2 choice: Complete the sentence with the precise expression. The proposed restriction ___ the organisation's stated commitment to access.",
+    "back": "runs counter to. run counter to means conflict with a principle, tendency, or expectation."
+  },
+  {
+    "id": 23,
+    "domain": "reading_part_1_multiple_choice_cloze",
+    "front": "C2 choice: Complete the sentence with the precise expression. The community is still trying to ___ the scale of the loss.",
+    "back": "come to terms with. come to terms with means gradually accept a difficult reality."
+  },
+  {
+    "id": 24,
+    "domain": "reading_part_1_multiple_choice_cloze",
+    "front": "C2 choice: Complete the sentence with the precise expression. The witness's prior relationship may ___ how the statement is interpreted.",
+    "back": "have a bearing on. have a bearing on means be relevant to or influence a decision."
+  },
+  {
+    "id": 25,
+    "domain": "reading_part_1_multiple_choice_cloze",
+    "front": "C2 choice: Complete the sentence with the precise expression. The timetable should ___ delays caused by seasonal weather.",
+    "back": "make allowances for. make allowances for means adjust expectations to account for a difficulty."
+  },
+  {
+    "id": 26,
+    "domain": "reading_part_1_multiple_choice_cloze",
+    "front": "C2 choice: Complete the sentence with the precise expression. Investigators did not ___ without checking the evidence.",
+    "back": "take the company's public explanation at face value. take something at face value means accept it without testing its truth."
+  },
+  {
+    "id": 27,
+    "domain": "reading_part_1_multiple_choice_cloze",
+    "front": "C2 choice: Complete the sentence with the precise expression. In debating minor details, the committee ___ the reform's main purpose.",
+    "back": "loses sight of. lose sight of means forget the central aim or larger context."
+  },
+  {
+    "id": 28,
+    "domain": "reading_part_1_multiple_choice_cloze",
+    "front": "C2 choice: Complete the sentence with the precise expression. One disappointing result should be ___ during a long project.",
+    "back": "kept in perspective. keep something in perspective means judge it within its proper scale and context."
+  },
+  {
+    "id": 29,
+    "domain": "reading_part_1_multiple_choice_cloze",
+    "front": "C2 choice: Complete the sentence with the precise expression. With incomplete safety data, officials chose to ___.",
+    "back": "err on the side of caution. err on the side of caution means choose the safer option when uncertain."
+  },
+  {
+    "id": 30,
+    "domain": "reading_part_1_multiple_choice_cloze",
+    "front": "C2 choice: Complete the sentence with the precise expression. The consultation process ___ despite meeting the legal minimum.",
+    "back": "leaves much to be desired. leave much to be desired means remain notably unsatisfactory."
+  },
+  {
+    "id": 31,
+    "domain": "reading_part_1_multiple_choice_cloze",
+    "front": "C2 choice: Complete the sentence with the precise expression. The witness's account ___ the sequence shown in the records.",
+    "back": "is at odds with. be at odds with means conflict or disagree with something."
+  },
+  {
+    "id": 32,
+    "domain": "reading_part_1_multiple_choice_cloze",
+    "front": "C2 choice: Complete the sentence with the precise expression. Ignoring repeated warnings would ___ accepting the known risk.",
+    "back": "be tantamount to. be tantamount to means have almost the same effect or meaning as something."
+  },
+  {
+    "id": 33,
+    "domain": "reading_part_1_multiple_choice_cloze",
+    "front": "C2 choice: Complete the sentence with the precise expression. A quieter workspace may ___ sustained analytical thinking.",
+    "back": "be conducive to. be conducive to means create conditions that support a result."
+  },
+  {
+    "id": 34,
+    "domain": "reading_part_1_multiple_choice_cloze",
+    "front": "C2 choice: Complete the sentence with the precise expression. Final approval is ___ the applicant providing independent verification.",
+    "back": "contingent on. be contingent on means depend on a stated condition."
+  },
+  {
+    "id": 35,
+    "domain": "reading_part_1_multiple_choice_cloze",
+    "front": "C2 choice: Complete the sentence with the precise expression. The response should be ___ the seriousness of the breach.",
+    "back": "commensurate with. be commensurate with means equal in degree and appropriately proportionate."
+  },
+  {
+    "id": 36,
+    "domain": "reading_part_1_multiple_choice_cloze",
+    "front": "C2 choice: Complete the sentence with the precise expression. It is ___ the agency to explain how the figures were derived.",
+    "back": "incumbent on. be incumbent on means be a duty or responsibility belonging to someone."
+  },
+  {
+    "id": 37,
+    "domain": "reading_part_1_multiple_choice_cloze",
+    "front": "C2 choice: Complete the sentence with the precise expression. Researchers must ___ how translation can alter a participant's meaning.",
+    "back": "be mindful of. be mindful of means remain deliberately aware of a relevant consideration."
+  },
+  {
+    "id": 38,
+    "domain": "reading_part_1_multiple_choice_cloze",
+    "front": "C2 choice: Complete the sentence with the precise expression. The forecast is ___ demand remaining broadly stable.",
+    "back": "predicated on. be predicated on means be based on an assumption or condition."
+  },
+  {
+    "id": 39,
+    "domain": "reading_part_1_multiple_choice_cloze",
+    "front": "C2 choice: Complete the sentence with the precise expression. The measure is ___ manipulation when oversight is weak.",
+    "back": "susceptible to. be susceptible to means be easily affected, harmed, or influenced."
+  },
+  {
+    "id": 40,
+    "domain": "reading_part_1_multiple_choice_cloze",
+    "front": "C2 choice: Complete the sentence with the precise expression. Community organisers were ___ securing the final compromise.",
+    "back": "instrumental in. be instrumental in means play an important practical role in achieving something."
+  },
+  {
+    "id": 41,
+    "domain": "reading_part_1_multiple_choice_cloze",
+    "front": "C2 choice: Complete the sentence with the precise expression. No single factor can ___ the sudden change in public opinion.",
+    "back": "account for. account for means explain the cause or full amount of something."
+  },
+  {
+    "id": 42,
+    "domain": "reading_part_1_multiple_choice_cloze",
+    "front": "C2 choice: Complete the sentence with the precise expression. The revisions ___ a complete change of strategy rather than a minor adjustment.",
+    "back": "amount to. amount to means be equivalent in effect or total."
+  },
+  {
+    "id": 43,
+    "domain": "reading_part_1_multiple_choice_cloze",
+    "front": "C2 choice: Complete the sentence with the precise expression. The spokesperson's certainty ___ recklessness given the limited evidence.",
+    "back": "borders on. border on means come close to an undesirable extreme."
+  },
+  {
+    "id": 44,
+    "domain": "reading_part_1_multiple_choice_cloze",
+    "front": "C2 choice: Complete the sentence with the precise expression. The appeal may ___ whether the email counts as formal notice.",
+    "back": "hinge on. hinge on means depend critically on one issue."
+  },
+  {
+    "id": 45,
+    "domain": "reading_part_1_multiple_choice_cloze",
+    "front": "C2 choice: Complete the sentence with the precise expression. The apparent contradiction may ___ two different definitions of success.",
+    "back": "stem from. stem from means originate in or be caused by something."
+  },
+  {
+    "id": 46,
+    "domain": "reading_part_1_multiple_choice_cloze",
+    "front": "C2 choice: Complete the sentence with the precise expression. Months of negotiation ___ a carefully qualified agreement.",
+    "back": "culminated in. culminate in means reach a final result after a process."
+  },
+  {
+    "id": 47,
+    "domain": "reading_part_1_multiple_choice_cloze",
+    "front": "C2 choice: Complete the sentence with the precise expression. The chair asked members to ___ commenting before the review ended.",
+    "back": "refrain from. refrain from is followed by an -ing form and means deliberately avoid an action."
+  },
+  {
+    "id": 48,
+    "domain": "reading_part_1_multiple_choice_cloze",
+    "front": "C2 choice: Complete the sentence with the precise expression. The team ___ manual checks only after the automated system failed.",
+    "back": "resorted to. resort to means use an option reluctantly when better methods are unavailable."
+  },
+  {
+    "id": 49,
+    "domain": "reading_part_1_multiple_choice_cloze",
+    "front": "C2 choice: Complete the sentence with the precise expression. The revised procedure ___ a signature that served no legal purpose.",
+    "back": "dispensed with. dispense with means remove or stop using something considered unnecessary."
+  },
+  {
+    "id": 50,
+    "domain": "reading_part_1_multiple_choice_cloze",
+    "front": "C2 choice: Complete the sentence with the precise expression. Few specialists now ___ the theory in its original form.",
+    "back": "subscribe to. subscribe to means accept or support an idea or belief."
+  },
+  {
+    "id": 51,
+    "domain": "reading_part_1_multiple_choice_cloze",
+    "front": "C2 choice: Complete the sentence with the precise expression. Colleagues finally ___ the director to reconsider the deadline.",
+    "back": "prevailed upon. prevail upon someone to do something means persuade them after sustained effort."
+  },
+  {
+    "id": 52,
+    "domain": "reading_part_1_multiple_choice_cloze",
+    "front": "C2 choice: Complete the sentence with the precise expression. On the technical question, the committee ___ the independent engineer.",
+    "back": "deferred to. defer to means accept another person's judgement because of their authority."
+  },
+  {
+    "id": 53,
+    "domain": "reading_part_1_multiple_choice_cloze",
+    "front": "C2 choice: Complete the sentence with the precise expression. The conclusion ___ earlier criticism without answering it directly.",
+    "back": "alludes to. allude to means refer indirectly rather than state openly."
+  },
+  {
+    "id": 54,
+    "domain": "reading_part_1_multiple_choice_cloze",
+    "front": "C2 choice: Complete the sentence with the precise expression. The surviving notebooks ___ the care with which the experiments were recorded.",
+    "back": "attest to. attest to means provide evidence that something is true."
+  },
+  {
+    "id": 55,
+    "domain": "reading_part_1_multiple_choice_cloze",
+    "front": "C2 choice: Complete the sentence with the precise expression. The new surveillance powers could ___ freedom of association.",
+    "back": "impinge on. impinge on means negatively affect or limit a right or activity."
+  },
+  {
+    "id": 56,
+    "domain": "reading_part_1_multiple_choice_cloze",
+    "front": "C2 choice: Complete the sentence with the precise expression. The lack of reliable transport ___ holding the event outside the city.",
+    "back": "militates against. militate against means make an outcome less likely or advisable."
+  },
+  {
+    "id": 57,
+    "domain": "reading_part_1_multiple_choice_cloze",
+    "front": "C2 choice: Complete the sentence with the precise expression. Residents refused to ___ a decision made without consultation.",
+    "back": "acquiesce in. acquiesce in means accept something reluctantly without active protest."
+  },
+  {
+    "id": 58,
+    "domain": "reading_part_1_multiple_choice_cloze",
+    "front": "C2 choice: Complete the sentence with the precise expression. The institute will ___ a five-year study of coastal change.",
+    "back": "embark on. embark on means begin a substantial project or course of action."
+  },
+  {
+    "id": 59,
+    "domain": "reading_part_1_multiple_choice_cloze",
+    "front": "C2 choice: Complete the sentence with the precise expression. The essay ___ the moral consequences of scientific uncertainty.",
+    "back": "grapples with. grapple with means make a serious effort to understand a difficult issue."
+  },
+  {
+    "id": 60,
+    "domain": "reading_part_1_multiple_choice_cloze",
+    "front": "C2 choice: Complete the sentence with the precise expression. The discussion ___ speculation whenever the evidence became thin.",
+    "back": "veered towards. veer towards means change direction and move towards a tendency or position."
+  },
+  {
+    "id": 61,
+    "domain": "reading_part_1_multiple_choice_cloze",
+    "front": "C2 choice: Complete the sentence with the precise expression. The available tests cannot yet ___ a less common explanation.",
+    "back": "rule out. rule out means eliminate something as impossible or irrelevant."
+  },
+  {
+    "id": 62,
+    "domain": "reading_part_1_multiple_choice_cloze",
+    "front": "C2 choice: Complete the sentence with the precise expression. Later interviews ___ the pattern first noticed in the survey.",
+    "back": "bear out. bear out means confirm a claim through supporting evidence."
+  },
+  {
+    "id": 63,
+    "domain": "reading_part_1_multiple_choice_cloze",
+    "front": "C2 choice: Complete the sentence with the precise expression. The review ___ one department for praise without explaining why.",
+    "back": "singles out. single out means select one person or thing for special attention."
+  },
+  {
+    "id": 64,
+    "domain": "reading_part_1_multiple_choice_cloze",
+    "front": "C2 choice: Complete the sentence with the precise expression. The council plans to ___ the least efficient vehicles over four years.",
+    "back": "phase out. phase out means remove something gradually rather than immediately."
+  },
+  {
+    "id": 65,
+    "domain": "reading_part_1_multiple_choice_cloze",
+    "front": "C2 choice: Complete the sentence with the precise expression. The organisation had to ___ its programme after funding declined.",
+    "back": "scale back. scale back means reduce size, ambition, or activity."
+  },
+  {
+    "id": 66,
+    "domain": "reading_part_1_multiple_choice_cloze",
+    "front": "C2 choice: Complete the sentence with the precise expression. The inquiry quickly ___ the gap between policy and practice.",
+    "back": "zeroed in on. zero in on means focus attention precisely on the most relevant point."
+  },
+  {
+    "id": 67,
+    "domain": "reading_part_1_multiple_choice_cloze",
+    "front": "C2 choice: Complete the sentence with the precise expression. The summary ___ the dispute that shaped the final decision.",
+    "back": "glosses over. gloss over means treat a difficulty too briefly or conceal its importance."
+  },
+  {
+    "id": 68,
+    "domain": "reading_part_1_multiple_choice_cloze",
+    "front": "C2 choice: Complete the sentence with the precise expression. Officials initially ___ the disruption caused by the closure.",
+    "back": "played down. play down means present something as less important or serious than it is."
+  },
+  {
+    "id": 69,
+    "domain": "reading_part_1_multiple_choice_cloze",
+    "front": "C2 choice: Complete the sentence with the precise expression. The contract must ___ the circumstances in which access can be withdrawn.",
+    "back": "spell out. spell out means state something clearly and in full detail."
+  },
+  {
+    "id": 70,
+    "domain": "reading_part_1_multiple_choice_cloze",
+    "front": "C2 choice: Complete the sentence with the precise expression. Voters must ___ the immediate benefit against the long-term cost.",
+    "back": "weigh up. weigh up means compare considerations carefully before deciding."
+  },
+  {
+    "id": 71,
+    "domain": "reading_part_1_multiple_choice_cloze",
+    "front": "C2 choice: Complete the sentence with the precise expression. The agency promised reform but failed to ___ its commitments.",
+    "back": "follow through on. follow through on means complete the action previously promised or begun."
+  },
+  {
+    "id": 72,
+    "domain": "reading_part_1_multiple_choice_cloze",
+    "front": "C2 choice: Complete the sentence with the precise expression. The exhibition did not ___ the expectations created by its publicity.",
+    "back": "live up to. live up to means meet a standard or expectation."
+  },
+  {
+    "id": 73,
+    "domain": "reading_part_1_multiple_choice_cloze",
+    "front": "C2 choice: Complete the sentence with the precise expression. New staff need time to ___ the organisation's complex procedures.",
+    "back": "get to grips with. get to grips with means begin to understand and manage something difficult."
+  },
+  {
+    "id": 74,
+    "domain": "reading_part_1_multiple_choice_cloze",
+    "front": "C2 choice: Complete the sentence with the precise expression. The working group ___ three alternatives for public consultation.",
+    "back": "put forward. put forward means formally suggest an idea for consideration."
+  },
+  {
+    "id": 75,
+    "domain": "reading_part_1_multiple_choice_cloze",
+    "front": "C2 choice: Complete the sentence with the precise expression. The court ___ the earlier ruling because the procedure was unfair.",
+    "back": "set aside. set aside means cancel a legal decision or reserve something for another purpose."
+  },
+  {
+    "id": 76,
+    "domain": "reading_part_1_multiple_choice_cloze",
+    "front": "C2 choice: Complete the sentence with the precise expression. The crisis ___ weaknesses that routine inspections had missed.",
+    "back": "laid bare. lay bare means reveal something previously hidden or insufficiently understood."
+  },
+  {
+    "id": 77,
+    "domain": "reading_part_1_multiple_choice_cloze",
+    "front": "C2 choice: Complete the sentence with the precise expression. Emergency funding may ___ services until a permanent solution is found.",
+    "back": "shore up. shore up means support something at risk of weakening or failing."
+  },
+  {
+    "id": 78,
+    "domain": "reading_part_1_multiple_choice_cloze",
+    "front": "C2 choice: Complete the sentence with the precise expression. Independent replication would ___ confidence in the original result.",
+    "back": "bolster. bolster means strengthen support, confidence, or effectiveness."
+  },
+  {
+    "id": 79,
+    "domain": "reading_part_1_multiple_choice_cloze",
+    "front": "C2 choice: Complete the sentence with the precise expression. The revised rules ___ the chair's power to exclude observers.",
+    "back": "curtail. curtail means reduce or restrict an activity, right, or period."
+  },
+  {
+    "id": 80,
+    "domain": "reading_part_1_multiple_choice_cloze",
+    "front": "C2 choice: Complete the sentence with the precise expression. The payment scheme is intended to ___ a long-standing inequality.",
+    "back": "redress. redress means correct or compensate for an unfair situation."
+  },
+  {
+    "id": 81,
+    "domain": "reading_part_1_multiple_choice_cloze",
+    "front": "C2 choice: Complete the sentence with the precise expression. A conflict of interest may ___ the adviser from taking part.",
+    "back": "preclude. preclude someone from doing something means make participation impossible or improper."
+  },
+  {
+    "id": 82,
+    "domain": "reading_part_1_multiple_choice_cloze",
+    "front": "C2 choice: Complete the sentence with the precise expression. The later evidence appears to ___ the whistleblower's original concern.",
+    "back": "vindicate. vindicate means show that a person or claim was justified."
+  },
+  {
+    "id": 83,
+    "domain": "reading_part_1_multiple_choice_cloze",
+    "front": "C2 choice: Complete the sentence with the precise expression. Phone records ___ the account given by the second witness.",
+    "back": "corroborate. corroborate means support a statement with independent evidence."
+  },
+  {
+    "id": 84,
+    "domain": "reading_part_1_multiple_choice_cloze",
+    "front": "C2 choice: Complete the sentence with the precise expression. The article makes serious allegations but does not ___ them.",
+    "back": "substantiate. substantiate means provide evidence proving that a claim has a sound basis."
+  },
+  {
+    "id": 85,
+    "domain": "reading_part_1_multiple_choice_cloze",
+    "front": "C2 choice: Complete the sentence with the precise expression. A different interpretation does not by itself ___ the original argument.",
+    "back": "refute. refute means prove a claim wrong, not merely disagree with it."
+  },
+  {
+    "id": 86,
+    "domain": "reading_part_1_multiple_choice_cloze",
+    "front": "C2 choice: Complete the sentence with the precise expression. The author never fully ___ the two conflicting definitions.",
+    "back": "reconciles. reconcile means make apparently incompatible ideas consistent."
+  },
+  {
+    "id": 87,
+    "domain": "reading_part_1_multiple_choice_cloze",
+    "front": "C2 choice: Complete the sentence with the precise expression. The final paragraph ___ the earlier claim by limiting its scope.",
+    "back": "qualifies. qualify means make a statement less absolute by adding a condition or limitation."
+  },
+  {
+    "id": 88,
+    "domain": "reading_part_1_multiple_choice_cloze",
+    "front": "C2 choice: Complete the sentence with the precise expression. The minister ___ that implementation had taken longer than expected.",
+    "back": "conceded. concede means admit a point, often reluctantly, in an argument."
+  },
+  {
+    "id": 89,
+    "domain": "reading_part_1_multiple_choice_cloze",
+    "front": "C2 choice: Complete the sentence with the precise expression. The report ___ that the reform succeeded but supplies little supporting data.",
+    "back": "asserts. assert means state something confidently, sometimes without proving it."
+  },
+  {
+    "id": 90,
+    "domain": "reading_part_1_multiple_choice_cloze",
+    "front": "C2 choice: Complete the sentence with the precise expression. Critics ___ that the measure addresses symptoms rather than causes.",
+    "back": "contend. contend means argue or maintain a position, especially in formal debate."
+  },
+  {
+    "id": 91,
+    "domain": "reading_part_1_multiple_choice_cloze",
+    "front": "C2 choice: Complete the sentence with the precise expression. From the guarded reply, readers may ___ that negotiations remain uncertain.",
+    "back": "infer. infer means reach a conclusion from evidence; a speaker implies, a listener infers."
+  },
+  {
+    "id": 92,
+    "domain": "reading_part_1_multiple_choice_cloze",
+    "front": "C2 choice: Complete the sentence with the precise expression. The wording may ___ criticism without expressing it directly.",
+    "back": "imply. imply means suggest a meaning indirectly rather than state it openly."
+  },
+  {
+    "id": 93,
+    "domain": "reading_part_1_multiple_choice_cloze",
+    "front": "C2 choice: Complete the sentence with the precise expression. The open question was designed to ___ a detailed personal account.",
+    "back": "elicit. elicit means draw out a response, fact, or reaction."
+  },
+  {
+    "id": 94,
+    "domain": "reading_part_1_multiple_choice_cloze",
+    "front": "C2 choice: Complete the sentence with the precise expression. The sparse description ___ a stronger sense of loss than explicit commentary.",
+    "back": "evokes. evoke means bring a feeling, memory, or image to mind."
+  },
+  {
+    "id": 95,
+    "domain": "reading_part_1_multiple_choice_cloze",
+    "front": "C2 choice: Complete the sentence with the precise expression. Clearer data might ___ concerns about the treatment's side effects.",
+    "back": "allay. allay means reduce a fear, suspicion, or concern."
+  },
+  {
+    "id": 96,
+    "domain": "reading_part_1_multiple_choice_cloze",
+    "front": "C2 choice: Complete the sentence with the precise expression. A rushed announcement could ___ public confusion about the change.",
+    "back": "exacerbate. exacerbate means make a problem or negative situation worse."
+  },
+  {
+    "id": 97,
+    "domain": "reading_part_1_multiple_choice_cloze",
+    "front": "C2 choice: Complete the sentence with the precise expression. Targeted support may ___ the policy's impact on low-income households.",
+    "back": "mitigate. mitigate means reduce the seriousness or harmful effect of something."
+  },
+  {
+    "id": 98,
+    "domain": "reading_part_1_multiple_choice_cloze",
+    "front": "C2 choice: Complete the sentence with the precise expression. Lower maintenance costs may partly ___ the higher purchase price.",
+    "back": "offset. offset means counterbalance a cost, disadvantage, or effect."
+  },
+  {
+    "id": 99,
+    "domain": "reading_part_1_multiple_choice_cloze",
+    "front": "C2 choice: Complete the sentence with the precise expression. Several untested assumptions ___ the confident forecast.",
+    "back": "underpin. underpin means form the supporting basis of an argument or system."
+  },
+  {
+    "id": 100,
+    "domain": "reading_part_1_multiple_choice_cloze",
+    "front": "C2 choice: Complete the sentence with the precise expression. The updated code will ___ the guidance issued five years ago.",
+    "back": "supersede. supersede means replace an older rule or document with one that has authority."
+  },
+  {
+    "id": 101,
+    "domain": "reading_part_1_multiple_choice_cloze",
+    "front": "C2 choice: Complete the sentence with the precise expression. The qualitative interviews ___ rather than duplicate the survey data.",
+    "back": "complement. complement means add a different feature that improves or completes something."
+  },
+  {
+    "id": 102,
+    "domain": "reading_part_1_multiple_choice_cloze",
+    "front": "C2 choice: Complete the sentence with the precise expression. The advisory panel ___ twelve specialists from six disciplines.",
+    "back": "comprises. comprise means consist of; the whole comprises the parts."
+  },
+  {
+    "id": 103,
+    "domain": "reading_part_1_multiple_choice_cloze",
+    "front": "C2 choice: Complete the sentence with the precise expression. A delay alone does not ___ proof of negligence.",
+    "back": "constitute. constitute means amount to or meet the definition of something."
+  },
+  {
+    "id": 104,
+    "domain": "reading_part_1_multiple_choice_cloze",
+    "front": "C2 choice: Complete the sentence with the precise expression. The code ___ gifts that could influence an official decision.",
+    "back": "proscribes. proscribe means formally forbid; prescribe means formally recommend or require."
+  },
+  {
+    "id": 105,
+    "domain": "reading_part_1_multiple_choice_cloze",
+    "front": "C2 choice: Complete the sentence with the precise expression. The regulation ___ a minimum period for public consultation.",
+    "back": "prescribes. prescribe means set down a required rule or treatment."
+  },
+  {
+    "id": 106,
+    "domain": "reading_part_1_multiple_choice_cloze",
+    "front": "C2 choice: Complete the sentence with the precise expression. A ___ observer has no personal stake in the outcome.",
+    "back": "disinterested. disinterested means impartial, not bored or lacking curiosity."
+  },
+  {
+    "id": 107,
+    "domain": "reading_part_1_multiple_choice_cloze",
+    "front": "C2 choice: Complete the sentence with the precise expression. An ___ audience may understand the topic but feel no desire to engage.",
+    "back": "uninterested. uninterested means not interested; it does not necessarily mean impartial."
+  },
+  {
+    "id": 108,
+    "domain": "reading_part_1_multiple_choice_cloze",
+    "front": "C2 choice: Complete the sentence with the precise expression. The explanation is ___ because it fits the evidence and known context.",
+    "back": "credible. credible means believable; credulous describes a person too ready to believe."
+  },
+  {
+    "id": 109,
+    "domain": "reading_part_1_multiple_choice_cloze",
+    "front": "C2 choice: Complete the sentence with the precise expression. A ___ reader may accept a dramatic claim without checking its source.",
+    "back": "credulous. credulous means excessively willing to believe, often without evidence."
+  },
+  {
+    "id": 110,
+    "domain": "reading_part_1_multiple_choice_cloze",
+    "front": "C2 choice: Complete the sentence with the precise expression. The report examines the ___ effects of changing interest rates.",
+    "back": "economic. economic relates to the economy; economical means avoiding waste or expense."
+  },
+  {
+    "id": 111,
+    "domain": "reading_part_1_multiple_choice_cloze",
+    "front": "C2 choice: Complete the sentence with the precise expression. The smaller engine is more ___ to run over long distances.",
+    "back": "economical. economical means cost-efficient or sparing in use."
+  },
+  {
+    "id": 112,
+    "domain": "reading_part_1_multiple_choice_cloze",
+    "front": "C2 choice: Complete the sentence with the precise expression. The agreement was a ___ change with lasting national importance.",
+    "back": "historic. historic means important in history; historical means relating to the past."
+  },
+  {
+    "id": 113,
+    "domain": "reading_part_1_multiple_choice_cloze",
+    "front": "C2 choice: Complete the sentence with the precise expression. The archive preserves ___ records from the early twentieth century.",
+    "back": "historical. historical describes material connected with past events."
+  },
+  {
+    "id": 114,
+    "domain": "reading_part_1_multiple_choice_cloze",
+    "front": "C2 choice: Complete the sentence with the precise expression. Officials prepared for the ___ arrival of the storm.",
+    "back": "imminent. imminent means about to happen; eminent means distinguished and respected."
+  },
+  {
+    "id": 115,
+    "domain": "reading_part_1_multiple_choice_cloze",
+    "front": "C2 choice: Complete the sentence with the precise expression. An ___ linguist delivered the opening lecture.",
+    "back": "eminent. eminent means highly respected within a profession or field."
+  },
+  {
+    "id": 116,
+    "domain": "reading_part_1_multiple_choice_cloze",
+    "front": "C2 choice: Complete the sentence with the precise expression. The committee needs a ___ solution that can be implemented quickly.",
+    "back": "practical. practical means workable; practicable means capable of being done."
+  },
+  {
+    "id": 117,
+    "domain": "reading_part_1_multiple_choice_cloze",
+    "front": "C2 choice: Complete the sentence with the precise expression. The route is technically ___ but would require substantial funding.",
+    "back": "practicable. practicable means possible to carry out in the circumstances."
+  },
+  {
+    "id": 118,
+    "domain": "reading_part_1_multiple_choice_cloze",
+    "front": "C2 choice: Complete the sentence with the precise expression. The review is broad but not fully ___ because two regions were omitted.",
+    "back": "comprehensive. comprehensive means covering all or nearly all relevant elements."
+  },
+  {
+    "id": 119,
+    "domain": "reading_part_1_multiple_choice_cloze",
+    "front": "C2 choice: Complete the sentence with the precise expression. The explanation became ___ once the technical terms were defined.",
+    "back": "comprehensible. comprehensible means understandable, not wide-ranging."
+  },
+  {
+    "id": 120,
+    "domain": "reading_part_1_multiple_choice_cloze",
+    "front": "C2 choice: Complete the sentence with the precise expression. The project suffered ___ interruptions throughout the day.",
+    "back": "continual. continual means repeated frequently with breaks between occurrences."
+  },
+  {
+    "id": 121,
+    "domain": "reading_part_2_open_cloze",
+    "front": "Open cloze: Scarcely ___ the announcement been made when objections emerged.",
+    "back": "had. Scarcely at the front triggers subject-auxiliary inversion with the past perfect."
+  },
+  {
+    "id": 122,
+    "domain": "reading_part_2_open_cloze",
+    "front": "Open cloze: Much ___ I respect her expertise, the conclusion remains unsupported.",
+    "back": "as. Much as introduces a formal concession meaning although."
+  },
+  {
+    "id": 123,
+    "domain": "reading_part_2_open_cloze",
+    "front": "Open cloze: The figures are lower than they were, but not ___ much.",
+    "back": "by. Not by much expresses a small difference in degree."
+  },
+  {
+    "id": 124,
+    "domain": "reading_part_2_open_cloze",
+    "front": "Open cloze: It was the timing, rather ___ the content, that caused offence.",
+    "back": "than. rather than marks the rejected alternative in a contrast."
+  },
+  {
+    "id": 125,
+    "domain": "reading_part_2_open_cloze",
+    "front": "Open cloze: Only after publication ___ the authors disclose the missing data.",
+    "back": "did. Initial only after requires inversion in the main clause."
+  },
+  {
+    "id": 126,
+    "domain": "reading_part_2_open_cloze",
+    "front": "Open cloze: The outcome was all the more surprising ___ no one had predicted it.",
+    "back": "because. all the more plus adjective is commonly followed by because."
+  },
+  {
+    "id": 127,
+    "domain": "reading_part_2_open_cloze",
+    "front": "Open cloze: ___ it not been for the subsidy, the service would have closed.",
+    "back": "Had. This is an inverted third conditional replacing if it had not been."
+  },
+  {
+    "id": 128,
+    "domain": "reading_part_2_open_cloze",
+    "front": "Open cloze: There is little point ___ revising a rule nobody applies.",
+    "back": "in. The fixed pattern is there is little point in doing something."
+  },
+  {
+    "id": 129,
+    "domain": "reading_part_2_open_cloze",
+    "front": "Open cloze: The evidence is insufficient, ___ alone conclusive.",
+    "back": "let. let alone introduces a stronger item that is even less true."
+  },
+  {
+    "id": 130,
+    "domain": "reading_part_2_open_cloze",
+    "front": "Open cloze: So intense ___ the pressure that several members resigned.",
+    "back": "was. Fronted so plus adjective requires inversion before a that-clause."
+  },
+  {
+    "id": 131,
+    "domain": "reading_part_2_open_cloze",
+    "front": "Open cloze: The policy applies irrespective ___ whether consent was recorded.",
+    "back": "of. irrespective of whether means without being affected by that condition."
+  },
+  {
+    "id": 132,
+    "domain": "reading_part_2_open_cloze",
+    "front": "Open cloze: No sooner had the vote ended ___ reporters requested comment.",
+    "back": "than. The correlative pattern is no sooner...than."
+  },
+  {
+    "id": 133,
+    "domain": "reading_part_2_open_cloze",
+    "front": "Open cloze: The plan is unlikely to succeed, still ___ to attract funding.",
+    "back": "less. still less introduces something even more unlikely."
+  },
+  {
+    "id": 134,
+    "domain": "reading_part_2_open_cloze",
+    "front": "Open cloze: ___ the concerns raised, the board approved the trial.",
+    "back": "Notwithstanding. It is a formal preposition meaning despite."
+  },
+  {
+    "id": 135,
+    "domain": "reading_part_2_open_cloze",
+    "front": "Open cloze: She spoke quietly so ___ not to wake the patient.",
+    "back": "as. so as not to expresses a negative purpose."
+  },
+  {
+    "id": 136,
+    "domain": "reading_part_2_open_cloze",
+    "front": "Open cloze: The report is useful ___ it identifies the main risks.",
+    "back": "because. because introduces the reason the report is useful."
+  },
+  {
+    "id": 137,
+    "domain": "reading_part_2_open_cloze",
+    "front": "Open cloze: ___ that the data are accurate, the trend remains modest.",
+    "back": "Granted. Granted that concedes a premise before qualifying its importance."
+  },
+  {
+    "id": 138,
+    "domain": "reading_part_2_open_cloze",
+    "front": "Open cloze: The chair insisted that every objection ___ recorded verbatim.",
+    "back": "be. insist that takes the mandative subjunctive base form in formal English."
+  },
+  {
+    "id": 139,
+    "domain": "reading_part_2_open_cloze",
+    "front": "Open cloze: I would sooner the details ___ confidential for now.",
+    "back": "remained. would sooner plus a different subject takes a past form."
+  },
+  {
+    "id": 140,
+    "domain": "reading_part_2_open_cloze",
+    "front": "Open cloze: The device is expensive, ___ is why adoption has been slow.",
+    "back": "which. The relative clause comments on the whole preceding idea."
+  },
+  {
+    "id": 141,
+    "domain": "reading_part_2_open_cloze",
+    "front": "Open cloze: However carefully the figures ___ checked, uncertainty remains.",
+    "back": "are. However plus adverb introduces an unlimited concession."
+  },
+  {
+    "id": 142,
+    "domain": "reading_part_2_open_cloze",
+    "front": "Open cloze: The committee did not so ___ reject the idea as postpone it.",
+    "back": "much. not so much X as Y corrects the first interpretation."
+  },
+  {
+    "id": 143,
+    "domain": "reading_part_2_open_cloze",
+    "front": "Open cloze: It is high time the agency ___ its guidance.",
+    "back": "updated. It is high time takes a past form for a present overdue action."
+  },
+  {
+    "id": 144,
+    "domain": "reading_part_2_open_cloze",
+    "front": "Open cloze: ___ there to be another delay, confidence would fall further.",
+    "back": "Were. Were there to be is an inverted formal conditional."
+  },
+  {
+    "id": 145,
+    "domain": "reading_part_2_open_cloze",
+    "front": "Open cloze: The more narrowly a claim is framed, the ___ it is to test.",
+    "back": "easier. The correlative comparison is the more..., the easier...."
+  },
+  {
+    "id": 146,
+    "domain": "reading_part_2_open_cloze",
+    "front": "Open cloze: Little ___ the researchers realise how influential the paper would become.",
+    "back": "did. Fronted little meaning not at all triggers inversion."
+  },
+  {
+    "id": 147,
+    "domain": "reading_part_2_open_cloze",
+    "front": "Open cloze: The decision was taken without reference ___ the published criteria.",
+    "back": "to. The fixed phrase is without reference to."
+  },
+  {
+    "id": 148,
+    "domain": "reading_part_2_open_cloze",
+    "front": "Open cloze: ___ is no denying that the timetable is ambitious.",
+    "back": "There. The fixed existential pattern is there is no denying."
+  },
+  {
+    "id": 149,
+    "domain": "reading_part_2_open_cloze",
+    "front": "Open cloze: The findings cannot be generalised, and ___ should they be.",
+    "back": "nor. nor introduces an inverted agreement with a negative statement."
+  },
+  {
+    "id": 150,
+    "domain": "reading_part_2_open_cloze",
+    "front": "Open cloze: We proceeded on the understanding ___ funding would continue.",
+    "back": "that. the understanding that introduces the assumed proposition."
+  },
+  {
+    "id": 151,
+    "domain": "reading_part_2_open_cloze",
+    "front": "Open cloze: The witness denied ever ___ seen the document.",
+    "back": "having. deny can take a perfect gerund for an earlier alleged action."
+  },
+  {
+    "id": 152,
+    "domain": "reading_part_2_open_cloze",
+    "front": "Open cloze: It is not for me ___ determine whether the conduct was lawful.",
+    "back": "to. The pattern not for someone to do marks limits of responsibility."
+  },
+  {
+    "id": 153,
+    "domain": "reading_part_2_open_cloze",
+    "front": "Open cloze: The recommendation is subject ___ approval by the full board.",
+    "back": "to. subject to means conditional upon."
+  },
+  {
+    "id": 154,
+    "domain": "reading_part_2_open_cloze",
+    "front": "Open cloze: Few people understood the rule, much ___ complied with it.",
+    "back": "less. much less adds a stronger negative consequence."
+  },
+  {
+    "id": 155,
+    "domain": "reading_part_2_open_cloze",
+    "front": "Open cloze: The scheme would be viable, ___ it were administered locally.",
+    "back": "provided. provided introduces a necessary condition."
+  },
+  {
+    "id": 156,
+    "domain": "reading_part_2_open_cloze",
+    "front": "Open cloze: The language was ambiguous to the point ___ being misleading.",
+    "back": "of. to the point of plus gerund expresses an extreme degree."
+  },
+  {
+    "id": 157,
+    "domain": "reading_part_2_open_cloze",
+    "front": "Open cloze: The outcome bears little resemblance ___ the original forecast.",
+    "back": "to. resemblance takes the preposition to."
+  },
+  {
+    "id": 158,
+    "domain": "reading_part_2_open_cloze",
+    "front": "Open cloze: ___ remains unclear is why the warning was ignored.",
+    "back": "What. A fused relative clause functions as the subject."
+  },
+  {
+    "id": 159,
+    "domain": "reading_part_2_open_cloze",
+    "front": "Open cloze: The new evidence is anything ___ decisive.",
+    "back": "but. anything but means not at all."
+  },
+  {
+    "id": 160,
+    "domain": "reading_part_2_open_cloze",
+    "front": "Open cloze: The proposal is sound, save ___ one unresolved legal issue.",
+    "back": "for. save for is a formal exception marker meaning except for."
+  },
+  {
+    "id": 161,
+    "domain": "reading_part_2_open_cloze",
+    "front": "Open cloze: The process was slow, ___ not entirely ineffective.",
+    "back": "if. if not introduces a limited contrast or qualification."
+  },
+  {
+    "id": 162,
+    "domain": "reading_part_2_open_cloze",
+    "front": "Open cloze: He is no more entitled to the files ___ any other applicant.",
+    "back": "than. no more...than establishes equal absence of entitlement."
+  },
+  {
+    "id": 163,
+    "domain": "reading_part_2_open_cloze",
+    "front": "Open cloze: The review found no evidence ___ which to base the allegation.",
+    "back": "on. base something on evidence becomes evidence on which to base it."
+  },
+  {
+    "id": 164,
+    "domain": "reading_part_2_open_cloze",
+    "front": "Open cloze: The task is demanding in ___ it requires constant judgement.",
+    "back": "that. in that introduces the respect in which a statement is true."
+  },
+  {
+    "id": 165,
+    "domain": "reading_part_2_open_cloze",
+    "front": "Open cloze: We had scarcely enough time to read the report, ___ alone verify it.",
+    "back": "let. let alone introduces the more demanding action."
+  },
+  {
+    "id": 166,
+    "domain": "reading_part_2_open_cloze",
+    "front": "Open cloze: The board may reconsider, depending ___ the inquiry's findings.",
+    "back": "on. depend on is the required prepositional pattern."
+  },
+  {
+    "id": 167,
+    "domain": "reading_part_2_open_cloze",
+    "front": "Open cloze: Under no circumstances ___ confidential notes be circulated.",
+    "back": "should. A fronted negative restriction triggers inversion."
+  },
+  {
+    "id": 168,
+    "domain": "reading_part_2_open_cloze",
+    "front": "Open cloze: The speaker talks as ___ the outcome were already certain.",
+    "back": "if. as if plus were presents an unreal comparison."
+  },
+  {
+    "id": 169,
+    "domain": "reading_part_2_open_cloze",
+    "front": "Open cloze: The agreement is binding, ___ reservations some members retain.",
+    "back": "whatever. whatever plus noun introduces an unlimited concession."
+  },
+  {
+    "id": 170,
+    "domain": "reading_part_2_open_cloze",
+    "front": "Open cloze: The evidence was such ___ the court ordered a new hearing.",
+    "back": "that. such that links a degree or character to its result."
+  },
+  {
+    "id": 171,
+    "domain": "reading_part_2_open_cloze",
+    "front": "Open cloze: She objected, not because the change was costly, ___ because it was rushed.",
+    "back": "but. not because X but because Y corrects the stated cause."
+  },
+  {
+    "id": 172,
+    "domain": "reading_part_2_open_cloze",
+    "front": "Open cloze: ___ being incomplete, the dataset still reveals a pattern.",
+    "back": "Despite. despite is followed by a noun or gerund, not a finite clause."
+  },
+  {
+    "id": 173,
+    "domain": "reading_part_2_open_cloze",
+    "front": "Open cloze: The claim is open ___ more than one interpretation.",
+    "back": "to. open to means capable of receiving or allowing."
+  },
+  {
+    "id": 174,
+    "domain": "reading_part_2_open_cloze",
+    "front": "Open cloze: It is by no ___ certain that the appeal will succeed.",
+    "back": "means. by no means is a formal intensifier meaning not at all."
+  },
+  {
+    "id": 175,
+    "domain": "reading_part_2_open_cloze",
+    "front": "Open cloze: The changes were introduced with a view ___ reducing delays.",
+    "back": "to. with a view to takes a noun or gerund because to is a preposition."
+  },
+  {
+    "id": 176,
+    "domain": "reading_part_3_word_formation",
+    "front": "Word formation from CONCEIVE: The original timetable proved _____.",
+    "back": "inconceivable. The negative prefix in- combines with conceivable; retain the internal e."
+  },
+  {
+    "id": 177,
+    "domain": "reading_part_3_word_formation",
+    "front": "Word formation from PERCEIVE: The improvement was barely _____.",
+    "back": "perceptible. The adjective uses the stem percept- plus -ible."
+  },
+  {
+    "id": 178,
+    "domain": "reading_part_3_word_formation",
+    "front": "Word formation from INSTITUTE: The reform met strong _____ resistance.",
+    "back": "institutional. Add -ion to form institution, then -al for the adjective."
+  },
+  {
+    "id": 179,
+    "domain": "reading_part_3_word_formation",
+    "front": "Word formation from RELY: The source's _____ could not be independently checked.",
+    "back": "reliability. Change reliable to reliability, replacing -le with -lity."
+  },
+  {
+    "id": 180,
+    "domain": "reading_part_3_word_formation",
+    "front": "Word formation from DENY: His refusal became increasingly _____.",
+    "back": "undeniable. Add un- and -able; deny changes y to i before the suffix."
+  },
+  {
+    "id": 181,
+    "domain": "reading_part_3_word_formation",
+    "front": "Word formation from COMPARE: The two samples are not directly _____.",
+    "back": "comparable. The adjective is comparable, with stress moving away from compare."
+  },
+  {
+    "id": 182,
+    "domain": "reading_part_3_word_formation",
+    "front": "Word formation from INFER: The conclusion rests on a highly _____ reading.",
+    "back": "inferential. inference becomes inferential by adding -tial after the noun stem."
+  },
+  {
+    "id": 183,
+    "domain": "reading_part_3_word_formation",
+    "front": "Word formation from PROPORTION: The penalty was criticised as _____.",
+    "back": "disproportionate. Add dis- and use the adjective ending -ate."
+  },
+  {
+    "id": 184,
+    "domain": "reading_part_3_word_formation",
+    "front": "Word formation from PRECEDE: The ruling was described as _____.",
+    "back": "unprecedented. The adjective unprecedented means having no earlier example."
+  },
+  {
+    "id": 185,
+    "domain": "reading_part_3_word_formation",
+    "front": "Word formation from AMBIGUOUS: The editor removed several _____.",
+    "back": "ambiguities. Form ambiguity, then change y to ie before plural -s."
+  },
+  {
+    "id": 186,
+    "domain": "reading_part_3_word_formation",
+    "front": "Word formation from EXCLUDE: The club was criticised for its _____.",
+    "back": "exclusivity. exclusive becomes exclusivity, changing -ve to -vity."
+  },
+  {
+    "id": 187,
+    "domain": "reading_part_3_word_formation",
+    "front": "Word formation from COHERE: The final section lacks _____.",
+    "back": "coherence. The abstract noun takes -ence."
+  },
+  {
+    "id": 188,
+    "domain": "reading_part_3_word_formation",
+    "front": "Word formation from INTRUDE: The monitoring was needlessly _____.",
+    "back": "intrusive. The adjective changes the stem to intrus- plus -ive."
+  },
+  {
+    "id": 189,
+    "domain": "reading_part_3_word_formation",
+    "front": "Word formation from CONSTRAIN: Budgetary _____ limited the study.",
+    "back": "constraints. The countable noun constraint takes plural -s here."
+  },
+  {
+    "id": 190,
+    "domain": "reading_part_3_word_formation",
+    "front": "Word formation from RESOLVE: The apparent contradiction remains _____.",
+    "back": "unresolved. Add un- to the past-participle adjective resolved."
+  },
+  {
+    "id": 191,
+    "domain": "reading_part_3_word_formation",
+    "front": "Word formation from OBJECT: The report questioned the analyst's _____.",
+    "back": "objectivity. objective changes -ve to -vity."
+  },
+  {
+    "id": 192,
+    "domain": "reading_part_3_word_formation",
+    "front": "Word formation from SUSTAIN: Critics doubted the model's long-term _____.",
+    "back": "sustainability. sustainable changes -le to -lity."
+  },
+  {
+    "id": 193,
+    "domain": "reading_part_3_word_formation",
+    "front": "Word formation from COMPATIBLE: The systems failed because of their _____.",
+    "back": "incompatibility. Add in- and change compatible to compatibility."
+  },
+  {
+    "id": 194,
+    "domain": "reading_part_3_word_formation",
+    "front": "Word formation from ADEQUATE: The response was criticised for its _____.",
+    "back": "inadequacy. Add in- and replace -ate with -acy."
+  },
+  {
+    "id": 195,
+    "domain": "reading_part_3_word_formation",
+    "front": "Word formation from CONFORM: The design ensures _____ with safety rules.",
+    "back": "conformity. The noun uses -ity, not the more general compliance unless the base changes."
+  },
+  {
+    "id": 196,
+    "domain": "reading_part_3_word_formation",
+    "front": "Word formation from DISCREET: The panel was praised for its _____.",
+    "back": "discretion. The noun loses the second e and takes -ion; discreet and discrete have different meanings."
+  },
+  {
+    "id": 197,
+    "domain": "reading_part_3_word_formation",
+    "front": "Word formation from AUTHORITY: The guide gives an _____ account.",
+    "back": "authoritative. The adjective authoritative means reliable and commanding respect."
+  },
+  {
+    "id": 198,
+    "domain": "reading_part_3_word_formation",
+    "front": "Word formation from CORRUPT: The inquiry exposed widespread _____.",
+    "back": "corruption. Add -ion to form the abstract noun."
+  },
+  {
+    "id": 199,
+    "domain": "reading_part_3_word_formation",
+    "front": "Word formation from ELABORATE: The proposal needs further _____.",
+    "back": "elaboration. Drop final e before adding -ion."
+  },
+  {
+    "id": 200,
+    "domain": "reading_part_3_word_formation",
+    "front": "Word formation from IMPLY: The remark carried an unintended _____.",
+    "back": "implication. The noun is implication, formed through the Latinate stem implic-."
+  },
+  {
+    "id": 201,
+    "domain": "reading_part_3_word_formation",
+    "front": "Word formation from CONSIST: The witness answered _____.",
+    "back": "inconsistently. Add in-, form consistent, then add -ly."
+  },
+  {
+    "id": 202,
+    "domain": "reading_part_3_word_formation",
+    "front": "Word formation from ACCESS: The archive is freely _____.",
+    "back": "accessible. The adjective doubles s and uses -ible."
+  },
+  {
+    "id": 203,
+    "domain": "reading_part_3_word_formation",
+    "front": "Word formation from CONTROVERSY: The decision remains deeply _____.",
+    "back": "controversial. Replace final y with -ial."
+  },
+  {
+    "id": 204,
+    "domain": "reading_part_3_word_formation",
+    "front": "Word formation from BENEFIT: The change proved _____ to smaller firms.",
+    "back": "beneficial. The adjective uses the stem benefic- plus -ial."
+  },
+  {
+    "id": 205,
+    "domain": "reading_part_3_word_formation",
+    "front": "Word formation from EMPHASISE: The conclusion gives undue _____ to cost.",
+    "back": "emphasis. The noun removes the verb ending -ise."
+  },
+  {
+    "id": 206,
+    "domain": "reading_part_3_word_formation",
+    "front": "Word formation from LEGITIMATE: The process gave the decision greater _____.",
+    "back": "legitimacy. Replace -ate with -acy."
+  },
+  {
+    "id": 207,
+    "domain": "reading_part_3_word_formation",
+    "front": "Word formation from TRANSPARENT: Greater _____ would improve trust.",
+    "back": "transparency. Replace -ent with -ency."
+  },
+  {
+    "id": 208,
+    "domain": "reading_part_3_word_formation",
+    "front": "Word formation from PERSIST: Her _____ eventually secured a review.",
+    "back": "persistence. The noun takes -ence."
+  },
+  {
+    "id": 209,
+    "domain": "reading_part_3_word_formation",
+    "front": "Word formation from INTERVENE: Early _____ prevented further loss.",
+    "back": "intervention. The noun changes the stem to intervent- plus -ion."
+  },
+  {
+    "id": 210,
+    "domain": "reading_part_3_word_formation",
+    "front": "Word formation from ASSUME: The argument contains several hidden _____.",
+    "back": "assumptions. The noun stem is assumpt-, followed by -ion and plural -s."
+  },
+  {
+    "id": 211,
+    "domain": "reading_part_3_word_formation",
+    "front": "Word formation from MAINTAIN: The equipment's _____ was neglected.",
+    "back": "maintenance. The noun is maintenance, with the spelling -tenance."
+  },
+  {
+    "id": 212,
+    "domain": "reading_part_3_word_formation",
+    "front": "Word formation from RESILIENT: The network showed remarkable _____.",
+    "back": "resilience. Replace -ent with -ence."
+  },
+  {
+    "id": 213,
+    "domain": "reading_part_3_word_formation",
+    "front": "Word formation from RECIPROCAL: Cooperation depends on _____.",
+    "back": "reciprocity. Replace -al with -ity and retain the stem reciproc-."
+  },
+  {
+    "id": 214,
+    "domain": "reading_part_3_word_formation",
+    "front": "Word formation from SIMULTANEOUS: The events occurred _____.",
+    "back": "simultaneously. Add -ly to the adjective, retaining -eous-."
+  },
+  {
+    "id": 215,
+    "domain": "reading_part_3_word_formation",
+    "front": "Word formation from ERR: The correction removed an _____ claim.",
+    "back": "erroneous. The adjective is erroneous, not errorous."
+  },
+  {
+    "id": 216,
+    "domain": "reading_part_3_word_formation",
+    "front": "Word formation from SUBSTANCE: The revisions were mainly _____.",
+    "back": "substantive. The adjective substantive means meaningful in content."
+  },
+  {
+    "id": 217,
+    "domain": "reading_part_3_word_formation",
+    "front": "Word formation from EXHAUST: The review was far from _____.",
+    "back": "exhaustive. The adjective exhaustive means complete and thorough."
+  },
+  {
+    "id": 218,
+    "domain": "reading_part_3_word_formation",
+    "front": "Word formation from ADVOCATE: The organisation is known for its _____.",
+    "back": "advocacy. Replace -ate with -acy for the activity noun."
+  },
+  {
+    "id": 219,
+    "domain": "reading_part_3_word_formation",
+    "front": "Word formation from DIVERGE: The two methods produced _____ results.",
+    "back": "divergent. The adjective takes -ent."
+  },
+  {
+    "id": 220,
+    "domain": "reading_part_3_word_formation",
+    "front": "Word formation from CONVERGE: There was unexpected _____ across the studies.",
+    "back": "convergence. The noun takes -ence."
+  },
+  {
+    "id": 221,
+    "domain": "reading_part_3_word_formation",
+    "front": "Word formation from PLAUSIBLE: The story gained _____ through repetition.",
+    "back": "plausibility. Replace -ble with -bility."
+  },
+  {
+    "id": 222,
+    "domain": "reading_part_3_word_formation",
+    "front": "Word formation from SCRUTINY: The accounts were carefully _____.",
+    "back": "scrutinised. The verb takes -ise in British spelling, followed by past-participle -d."
+  },
+  {
+    "id": 223,
+    "domain": "reading_part_3_word_formation",
+    "front": "Word formation from IMPARTIAL: The mediator's _____ was questioned.",
+    "back": "impartiality. Add -ity to the adjective."
+  },
+  {
+    "id": 224,
+    "domain": "reading_part_3_word_formation",
+    "front": "Word formation from VOLUNTEER: Participation was entirely _____.",
+    "back": "voluntary. The adjective changes the stem ending from -eer to -ary."
+  },
+  {
+    "id": 225,
+    "domain": "reading_part_3_word_formation",
+    "front": "Word formation from ORIGIN: The proposal was praised for its _____.",
+    "back": "originality. Form original, then replace -al with -ality."
+  },
+  {
+    "id": 226,
+    "domain": "reading_part_3_word_formation",
+    "front": "Word formation from DEFINITE: The postponement cannot continue _____.",
+    "back": "indefinitely. Add in-, form indefinite, then add -ly."
+  },
+  {
+    "id": 227,
+    "domain": "reading_part_3_word_formation",
+    "front": "Word formation from STABLE: Political _____ delayed implementation.",
+    "back": "instability. Add in- and change stable to stability."
+  },
+  {
+    "id": 228,
+    "domain": "reading_part_3_word_formation",
+    "front": "Word formation from CONVENIENT: The meeting was postponed for _____.",
+    "back": "convenience. Replace -ient with -ience."
+  },
+  {
+    "id": 229,
+    "domain": "reading_part_3_word_formation",
+    "front": "Word formation from ADVERSE: The team succeeded despite considerable _____.",
+    "back": "adversity. Replace -e with -ity to form the abstract noun."
+  },
+  {
+    "id": 230,
+    "domain": "reading_part_3_word_formation",
+    "front": "Word formation from NOTICE: The two versions are _____ different.",
+    "back": "noticeably. noticeable drops final e before -ly."
+  },
+  {
+    "id": 231,
+    "domain": "reading_part_4_key_word_transformation",
+    "front": "Key word: RATHER. Rewrite: I prefer postponing the vote to making a rushed decision.",
+    "back": "I would rather postpone the vote than make a rushed decision. Rather must remain unchanged."
+  },
+  {
+    "id": 232,
+    "domain": "reading_part_4_key_word_transformation",
+    "front": "Key word: SOONER. Rewrite: She prefers that we do not publish yet.",
+    "back": "She would sooner we did not publish yet. A different subject after would sooner takes a past form."
+  },
+  {
+    "id": 233,
+    "domain": "reading_part_4_key_word_transformation",
+    "front": "Key word: ACCOUNT. Rewrite: The forecast failed to consider seasonal demand.",
+    "back": "The forecast did not take seasonal demand into account. The fixed phrase is take something into account."
+  },
+  {
+    "id": 234,
+    "domain": "reading_part_4_key_word_transformation",
+    "front": "Key word: BEARING. Rewrite: His earlier statement is relevant to the appeal.",
+    "back": "His earlier statement has a bearing on the appeal. The expression means influences or relates to."
+  },
+  {
+    "id": 235,
+    "domain": "reading_part_4_key_word_transformation",
+    "front": "Key word: MEANS. Rewrite: The result is not certain at all.",
+    "back": "The result is by no means certain. By no means is a formal negative intensifier."
+  },
+  {
+    "id": 236,
+    "domain": "reading_part_4_key_word_transformation",
+    "front": "Key word: BUT. Rewrite: The explanation was completely unconvincing.",
+    "back": "The explanation was anything but convincing. Anything but means not at all."
+  },
+  {
+    "id": 237,
+    "domain": "reading_part_4_key_word_transformation",
+    "front": "Key word: POINT. Rewrite: Arguing about that detail is useless.",
+    "back": "There is no point in arguing about that detail. In is followed by the gerund."
+  },
+  {
+    "id": 238,
+    "domain": "reading_part_4_key_word_transformation",
+    "front": "Key word: ODDS. Rewrite: Her account conflicts with the official record.",
+    "back": "Her account is at odds with the official record. At odds with expresses conflict."
+  },
+  {
+    "id": 239,
+    "domain": "reading_part_4_key_word_transformation",
+    "front": "Key word: SHORT. Rewrite: The service did not meet the promised standard.",
+    "back": "The service fell short of the promised standard. Fall short of means fail to reach."
+  },
+  {
+    "id": 240,
+    "domain": "reading_part_4_key_word_transformation",
+    "front": "Key word: SOONER. Rewrite: Immediately after the doors opened, the queue formed.",
+    "back": "No sooner had the doors opened than the queue formed. Initial no sooner requires inversion and than."
+  },
+  {
+    "id": 241,
+    "domain": "reading_part_4_key_word_transformation",
+    "front": "Use BOUND unchanged to rewrite: A confidentiality clause prevents us from disclosing the figures.",
+    "back": "We are bound by a confidentiality clause not to disclose the figures. Check that the meaning and emphasis remain equivalent."
+  },
+  {
+    "id": 242,
+    "domain": "reading_part_4_key_word_transformation",
+    "front": "Use LIKELIHOOD unchanged to rewrite: The inquiry probably will not finish this month.",
+    "back": "There is little likelihood of the inquiry finishing this month. Check that the meaning and emphasis remain equivalent."
+  },
+  {
+    "id": 243,
+    "domain": "reading_part_4_key_word_transformation",
+    "front": "Use EVENT unchanged to rewrite: If the alarm fails, use the manual release.",
+    "back": "In the event of the alarm failing, use the manual release. Check that the meaning and emphasis remain equivalent."
+  },
+  {
+    "id": 244,
+    "domain": "reading_part_4_key_word_transformation",
+    "front": "Use SCOPE unchanged to rewrite: I am not responsible for deciding the legal issue.",
+    "back": "Deciding the legal issue is beyond the scope of my responsibility. Check that the meaning and emphasis remain equivalent."
+  },
+  {
+    "id": 245,
+    "domain": "reading_part_4_key_word_transformation",
+    "front": "Use BEHALF unchanged to rewrite: Mina signed the agreement for the association.",
+    "back": "Mina signed the agreement on behalf of the association. Check that the meaning and emphasis remain equivalent."
+  },
+  {
+    "id": 246,
+    "domain": "reading_part_4_key_word_transformation",
+    "front": "Use EXCEPTION unchanged to rewrite: Every department supported the change except Finance.",
+    "back": "With the exception of Finance, every department supported the change. Check that the meaning and emphasis remain equivalent."
+  },
+  {
+    "id": 247,
+    "domain": "reading_part_4_key_word_transformation",
+    "front": "Use LIGHT unchanged to rewrite: We revised the guidance because of the new evidence.",
+    "back": "We revised the guidance in the light of the new evidence. Check that the meaning and emphasis remain equivalent."
+  },
+  {
+    "id": 248,
+    "domain": "reading_part_4_key_word_transformation",
+    "front": "Use REGARD unchanged to rewrite: The two methods are similar in one important respect.",
+    "back": "The two methods are similar with regard to one important feature. Check that the meaning and emphasis remain equivalent."
+  },
+  {
+    "id": 249,
+    "domain": "reading_part_4_key_word_transformation",
+    "front": "Use VERGE unchanged to rewrite: The firm was almost insolvent when funding arrived.",
+    "back": "The firm was on the verge of insolvency when funding arrived. Check that the meaning and emphasis remain equivalent."
+  },
+  {
+    "id": 250,
+    "domain": "reading_part_4_key_word_transformation",
+    "front": "Use CAPABLE unchanged to rewrite: The software can process far larger datasets.",
+    "back": "The software is capable of processing far larger datasets. Check that the meaning and emphasis remain equivalent."
+  },
+  {
+    "id": 251,
+    "domain": "reading_part_4_key_word_transformation",
+    "front": "Use OBJECTION unchanged to rewrite: I do not mind extending the consultation.",
+    "back": "I have no objection to extending the consultation. Check that the meaning and emphasis remain equivalent."
+  },
+  {
+    "id": 252,
+    "domain": "reading_part_4_key_word_transformation",
+    "front": "Use INTENTION unchanged to rewrite: They never planned to withdraw the service.",
+    "back": "They had no intention of withdrawing the service. Check that the meaning and emphasis remain equivalent."
+  },
+  {
+    "id": 253,
+    "domain": "reading_part_4_key_word_transformation",
+    "front": "Use NEEDLESS unchanged to rewrite: You did not have to rewrite the whole section.",
+    "back": "Needless to say, rewriting the whole section was unnecessary. Check that the meaning and emphasis remain equivalent."
+  },
+  {
+    "id": 254,
+    "domain": "reading_part_4_key_word_transformation",
+    "front": "Use QUESTION unchanged to rewrite: New evidence has made the witness's reliability doubtful.",
+    "back": "The new evidence calls the witness's reliability into question. Check that the meaning and emphasis remain equivalent."
+  },
+  {
+    "id": 255,
+    "domain": "reading_part_4_key_word_transformation",
+    "front": "Use PROVIDED unchanged to rewrite: You may quote the data if you identify the source.",
+    "back": "You may quote the data provided that you identify the source. Check that the meaning and emphasis remain equivalent."
+  },
+  {
+    "id": 256,
+    "domain": "reading_part_4_key_word_transformation",
+    "front": "Use CASE unchanged to rewrite: She may arrive late, so begin without her.",
+    "back": "In case she arrives late, begin without her. Check that the meaning and emphasis remain equivalent."
+  },
+  {
+    "id": 257,
+    "domain": "reading_part_4_key_word_transformation",
+    "front": "Use DENYING unchanged to rewrite: The timetable is clearly unrealistic.",
+    "back": "There is no denying that the timetable is unrealistic. Check that the meaning and emphasis remain equivalent."
+  },
+  {
+    "id": 258,
+    "domain": "reading_part_4_key_word_transformation",
+    "front": "Use MATTER unchanged to rewrite: The explanation was irrelevant to the complaint.",
+    "back": "The explanation had no bearing on the matter complained of. Check that the meaning and emphasis remain equivalent."
+  },
+  {
+    "id": 259,
+    "domain": "reading_part_4_key_word_transformation",
+    "front": "Use UNDERSTANDING unchanged to rewrite: We agreed because we believed costs were fixed.",
+    "back": "We agreed on the understanding that costs were fixed. Check that the meaning and emphasis remain equivalent."
+  },
+  {
+    "id": 260,
+    "domain": "reading_part_4_key_word_transformation",
+    "front": "Use ACCOUNT unchanged to rewrite: Seasonal variation explains part of the decline.",
+    "back": "Part of the decline can be explained on account of seasonal variation. Check that ACCOUNT remains unchanged and the meaning remains equivalent."
+  },
+  {
+    "id": 261,
+    "domain": "reading_part_4_key_word_transformation",
+    "front": "Use FAIL unchanged to rewrite: If all else is unsuccessful, contact the regulator.",
+    "back": "If all else should fail, contact the regulator. Check that FAIL remains unchanged and the meaning remains equivalent."
+  },
+  {
+    "id": 262,
+    "domain": "reading_part_4_key_word_transformation",
+    "front": "Use SAVE unchanged to rewrite: The draft is complete except for two references.",
+    "back": "The draft is complete save for two references. Check that the meaning and emphasis remain equivalent."
+  },
+  {
+    "id": 263,
+    "domain": "reading_part_4_key_word_transformation",
+    "front": "Use WERE unchanged to rewrite: A further delay would seriously damage confidence.",
+    "back": "Were there to be a further delay, confidence would be seriously damaged. Check that the meaning and emphasis remain equivalent."
+  },
+  {
+    "id": 264,
+    "domain": "reading_part_4_key_word_transformation",
+    "front": "Use HAD unchanged to rewrite: Without her intervention, the talks would have collapsed.",
+    "back": "Had she not intervened, the talks would have collapsed. Check that the meaning and emphasis remain equivalent."
+  },
+  {
+    "id": 265,
+    "domain": "reading_part_4_key_word_transformation",
+    "front": "Use UNTIL unchanged to rewrite: Only after the audit did they notice the discrepancy.",
+    "back": "It was not until the audit that they noticed the discrepancy. Check that the meaning and emphasis remain equivalent."
+  },
+  {
+    "id": 266,
+    "domain": "reading_part_4_key_word_transformation",
+    "front": "Use SUCH unchanged to rewrite: The evidence was so strong that a retrial was ordered.",
+    "back": "Such was the strength of the evidence that a retrial was ordered. Check that the meaning and emphasis remain equivalent."
+  },
+  {
+    "id": 267,
+    "domain": "reading_part_4_key_word_transformation",
+    "front": "Use LITTLE unchanged to rewrite: The team did not realise the discovery's importance.",
+    "back": "Little did the team realise how important the discovery was. Check that the meaning and emphasis remain equivalent."
+  },
+  {
+    "id": 268,
+    "domain": "reading_part_4_key_word_transformation",
+    "front": "Use MUCH unchanged to rewrite: The plan is not a reform; it is a postponement.",
+    "back": "The plan is not so much a reform as a postponement. Check that the meaning and emphasis remain equivalent."
+  },
+  {
+    "id": 269,
+    "domain": "reading_part_4_key_word_transformation",
+    "front": "Use MEANT unchanged to rewrite: The remark was intended as reassurance, not criticism.",
+    "back": "The remark was meant to reassure rather than criticise. Check that the meaning and emphasis remain equivalent."
+  },
+  {
+    "id": 270,
+    "domain": "reading_part_4_key_word_transformation",
+    "front": "Use STOPPING unchanged to rewrite: Nothing prevents the board from reconsidering.",
+    "back": "There is nothing stopping the board from reconsidering. Check that the meaning and emphasis remain equivalent."
+  },
+  {
+    "id": 271,
+    "domain": "reading_part_4_key_word_transformation",
+    "front": "Use OWING unchanged to rewrite: The hearing was cancelled because the chair was ill.",
+    "back": "The hearing was cancelled owing to the chair's illness. Check that the meaning and emphasis remain equivalent."
+  },
+  {
+    "id": 272,
+    "domain": "reading_part_4_key_word_transformation",
+    "front": "Use VIEW unchanged to rewrite: They introduced monitoring to reduce repeated errors.",
+    "back": "They introduced monitoring with a view to reducing repeated errors. Check that the meaning and emphasis remain equivalent."
+  },
+  {
+    "id": 273,
+    "domain": "reading_part_4_key_word_transformation",
+    "front": "Use POINT unchanged to rewrite: The delays became so severe that the service failed.",
+    "back": "The delays reached the point where the service failed. Check that the meaning and emphasis remain equivalent."
+  },
+  {
+    "id": 274,
+    "domain": "reading_part_4_key_word_transformation",
+    "front": "Use RESPECT unchanged to rewrite: The second proposal differs only in its timetable.",
+    "back": "The second proposal differs only with respect to its timetable. Check that the meaning and emphasis remain equivalent."
+  },
+  {
+    "id": 275,
+    "domain": "reading_part_4_key_word_transformation",
+    "front": "Use THOUGH unchanged to rewrite: The sample is small, but the pattern deserves attention.",
+    "back": "Small though the sample is, the pattern deserves attention. Check that the meaning and emphasis remain equivalent."
+  },
+  {
+    "id": 276,
+    "domain": "reading_part_4_key_word_transformation",
+    "front": "Use WHATSOEVER unchanged to rewrite: There is absolutely no evidence for that allegation.",
+    "back": "There is no evidence whatsoever for that allegation. Check that the meaning and emphasis remain equivalent."
+  },
+  {
+    "id": 277,
+    "domain": "reading_part_4_key_word_transformation",
+    "front": "Use ANYTHING unchanged to rewrite: The negotiations were not straightforward at all.",
+    "back": "The negotiations were anything but straightforward. Check that the meaning and emphasis remain equivalent."
+  },
+  {
+    "id": 278,
+    "domain": "reading_part_4_key_word_transformation",
+    "front": "Use FAR unchanged to rewrite: The second estimate is much more realistic.",
+    "back": "The second estimate is far more realistic than the first. Check that the meaning and emphasis remain equivalent."
+  },
+  {
+    "id": 279,
+    "domain": "reading_part_4_key_word_transformation",
+    "front": "Use SO unchanged to rewrite: The archive is valuable because it contains private letters.",
+    "back": "What makes the archive so valuable is its private correspondence. Check that the meaning and emphasis remain equivalent."
+  },
+  {
+    "id": 280,
+    "domain": "reading_part_4_key_word_transformation",
+    "front": "Use ONLY unchanged to rewrite: The flaw became clear when the model was tested externally.",
+    "back": "Only when tested externally did the model's flaw become clear. Check that the meaning and emphasis remain equivalent."
+  },
+  {
+    "id": 281,
+    "domain": "reading_part_4_key_word_transformation",
+    "front": "Use PRIOR unchanged to rewrite: Staff received no warning before the announcement.",
+    "back": "Staff received no prior warning of the announcement. Check that the meaning and emphasis remain equivalent."
+  },
+  {
+    "id": 282,
+    "domain": "reading_part_4_key_word_transformation",
+    "front": "Use RISK unchanged to rewrite: Publishing now might undermine the investigation.",
+    "back": "Publishing now would run the risk of undermining the investigation. Check that the meaning and emphasis remain equivalent."
+  },
+  {
+    "id": 283,
+    "domain": "reading_part_4_key_word_transformation",
+    "front": "Use REASON unchanged to rewrite: The failure occurred because oversight was weak.",
+    "back": "Weak oversight was the reason for the failure. Check that the meaning and emphasis remain equivalent."
+  },
+  {
+    "id": 284,
+    "domain": "reading_part_4_key_word_transformation",
+    "front": "Use IMPOSSIBLE unchanged to rewrite: Nobody can verify the claim from the surviving records.",
+    "back": "The surviving records make it impossible to verify the claim. Check that the meaning and emphasis remain equivalent."
+  },
+  {
+    "id": 285,
+    "domain": "reading_part_4_key_word_transformation",
+    "front": "Use DIFFERENCE unchanged to rewrite: The amendment did not affect the final outcome.",
+    "back": "The amendment made no difference to the final outcome. Check that the meaning and emphasis remain equivalent."
+  },
+  {
+    "id": 286,
+    "domain": "reading_part_5_multiple_choice",
+    "front": "A narrator praises a result but criticises the method. What distinction matters?",
+    "back": "Separate evaluation of the outcome from evaluation of the process; a positive word about one does not transfer to the other."
+  },
+  {
+    "id": 287,
+    "domain": "reading_part_5_multiple_choice",
+    "front": "An option uses always, while the text says often. What is the problem?",
+    "back": "The option overstates frequency. Scope words must match the text precisely."
+  },
+  {
+    "id": 288,
+    "domain": "reading_part_5_multiple_choice",
+    "front": "Where is a writer likely to reveal a qualified position?",
+    "back": "Look after contrast markers such as however, yet, admittedly, or even so."
+  },
+  {
+    "id": 289,
+    "domain": "reading_part_5_multiple_choice",
+    "front": "How do you test an inference option?",
+    "back": "Identify the textual evidence and ask whether the conclusion is necessary or merely possible."
+  },
+  {
+    "id": 290,
+    "domain": "reading_part_5_multiple_choice",
+    "front": "What makes a purpose question different from a detail question?",
+    "back": "Purpose asks what the writer is trying to achieve by including the passage, not simply what it says."
+  },
+  {
+    "id": 291,
+    "domain": "reading_part_5_multiple_choice",
+    "front": "A paragraph begins with This objection. What must you locate?",
+    "back": "Find the earlier claim being labelled an objection; the reference creates cohesion across paragraphs."
+  },
+  {
+    "id": 292,
+    "domain": "reading_part_5_multiple_choice",
+    "front": "Why can repeated vocabulary signal a distractor?",
+    "back": "Exam options often repeat surface words while changing the relationship, attitude, or conclusion."
+  },
+  {
+    "id": 293,
+    "domain": "reading_part_5_multiple_choice",
+    "front": "What should guide paragraph placement in a gapped text?",
+    "back": "Track reference, topic development, logical function, and links on both sides of the gap."
+  },
+  {
+    "id": 294,
+    "domain": "reading_part_5_multiple_choice",
+    "front": "How should you handle an unfamiliar word in a long text?",
+    "back": "Use grammar, nearby contrast, examples, and the paragraph's purpose before deciding whether the word is essential."
+  },
+  {
+    "id": 295,
+    "domain": "reading_part_5_multiple_choice",
+    "front": "What is a text-organisation question testing?",
+    "back": "It tests why information appears where it does and how a section advances the whole argument."
+  },
+  {
+    "id": 296,
+    "domain": "reading_part_5_multiple_choice",
+    "front": "Two options are factually true. How do you choose?",
+    "back": "Select the one that answers the exact stem and matches the relevant part of the text."
+  },
+  {
+    "id": 297,
+    "domain": "reading_part_5_multiple_choice",
+    "front": "What does a concession do in an argument?",
+    "back": "It acknowledges a point before limiting it or showing why the main position still holds."
+  },
+  {
+    "id": 298,
+    "domain": "reading_part_5_multiple_choice",
+    "front": "How can attitude be conveyed without an obvious adjective?",
+    "back": "Verb choice, quotation marks, understatement, contrast, and selection of detail can signal stance."
+  },
+  {
+    "id": 299,
+    "domain": "reading_part_5_multiple_choice",
+    "front": "What is the safest first step in multiple matching?",
+    "back": "Read the questions for distinctive concepts, then scan for paraphrases rather than identical wording."
+  },
+  {
+    "id": 300,
+    "domain": "reading_part_5_multiple_choice",
+    "front": "Why reread beyond the matching sentence?",
+    "back": "The next clause may qualify, reverse, or attribute the apparent match to someone else."
+  },
+  {
+    "id": 301,
+    "domain": "reading_part_5_multiple_choice",
+    "front": "A paragraph recounts a failed trial before presenting a new method. What is its likely function?",
+    "back": "It establishes the problem that motivated the new method. The failed trial is not merely background detail: it creates a reason for the later development and helps the reader understand why change was necessary."
+  },
+  {
+    "id": 302,
+    "domain": "reading_part_5_multiple_choice",
+    "front": "Minimal contrast: a writer sounds wry rather than hostile. What evidence would support 'wry'?",
+    "back": "Look for amused, slightly critical understatement, perhaps a neat contrast or dry observation. Hostility needs sharper blame or aggression. A mildly comic description of a failure can be wry without showing anger."
+  },
+  {
+    "id": 303,
+    "domain": "reading_part_5_multiple_choice",
+    "front": "An option accurately describes one sentence but claims it represents the whole article. What is wrong?",
+    "back": "Its scope is too broad. Evidence about one example cannot automatically establish the writer's overall position. Compare the option's reach with the passage section named in the question."
+  },
+  {
+    "id": 304,
+    "domain": "reading_part_5_multiple_choice",
+    "front": "Why should you identify who owns each opinion in a complex paragraph?",
+    "back": "A writer may quote a researcher only to challenge that researcher's conclusion. Tracking attribution prevents you from assigning a quoted claim to the writer. Verbs such as 'argues', 'admits' and 'objects' reveal ownership."
+  },
+  {
+    "id": 305,
+    "domain": "reading_part_5_multiple_choice",
+    "front": "The author calls a proposal 'a sticking plaster on a fractured system'. What does the image imply?",
+    "back": "The proposal offers a small, superficial remedy for a serious structural problem. Decode the relationship within the metaphor rather than choosing an option merely because it mentions medical treatment."
+  },
+  {
+    "id": 306,
+    "domain": "reading_part_5_multiple_choice",
+    "front": "How can an apparently complimentary sentence express irony?",
+    "back": "Context may make the literal praise impossible or absurd. 'Another triumph for careful planning' after a preventable collapse criticises the planning. Test whether the surface meaning fits the surrounding events and tone."
+  },
+  {
+    "id": 307,
+    "domain": "reading_part_5_multiple_choice",
+    "front": "In 'Granted, the archive is incomplete; nevertheless, a pattern emerges', which claim carries the writer's position?",
+    "back": "The claim after 'nevertheless' carries the main position. 'Granted' concedes a limitation, but the pivot signals that the writer considers the remaining evidence sufficient to support a pattern."
+  },
+  {
+    "id": 308,
+    "domain": "reading_part_5_multiple_choice",
+    "front": "Reference check: what does 'the latter possibility' require you to locate?",
+    "back": "Find the two previously stated possibilities and select the second, not simply the nearest noun. Then substitute that full idea into the sentence to confirm that the logic remains coherent."
+  },
+  {
+    "id": 309,
+    "domain": "reading_part_5_multiple_choice",
+    "front": "Why might a writer include one vivid individual case after presenting statistics?",
+    "back": "The case can make an abstract trend concrete and show its human consequences. It illustrates the data rather than proving the entire trend by itself, so avoid options claiming one case establishes general truth."
+  },
+  {
+    "id": 310,
+    "domain": "reading_part_5_multiple_choice",
+    "front": "A paragraph opens with 'Can we really call this progress?' What can the rhetorical question do?",
+    "back": "It can cast doubt on the accepted description of progress and prepare a challenge. Read the following sentences to confirm its direction, because a rhetorical question may also introduce an answer or change of focus."
+  },
+  {
+    "id": 311,
+    "domain": "reading_part_5_multiple_choice",
+    "front": "Evidence scale: how does 'suggests' differ from 'demonstrates' in an answer option?",
+    "back": "'Suggests' allows a plausible but uncertain conclusion; 'demonstrates' claims decisive proof. If the passage mentions limited samples or competing explanations, an option using 'demonstrates' probably overstates the evidence."
+  },
+  {
+    "id": 312,
+    "domain": "reading_part_5_multiple_choice",
+    "front": "What stance is conveyed by 'This may, in certain circumstances, prove beneficial'?",
+    "back": "The writer offers carefully qualified approval. 'May' limits certainty, while 'in certain circumstances' restricts when the benefit applies. An option claiming universal enthusiasm would erase both qualifications."
+  },
+  {
+    "id": 313,
+    "domain": "reading_part_5_multiple_choice",
+    "front": "A passage says two trends occurred together. Why should you resist an option claiming one caused the other?",
+    "back": "Simultaneous change establishes correlation, not causation. A causal answer needs language showing that one trend produced the other or evidence excluding alternative explanations."
+  },
+  {
+    "id": 314,
+    "domain": "reading_part_5_multiple_choice",
+    "front": "Chronology trap: the passage mentions a discovery before a policy. What must an answer avoid assuming?",
+    "back": "Earlier mention does not necessarily mean the discovery caused the policy. Check explicit dates, causal connectors and whether the text has arranged ideas thematically rather than chronologically."
+  },
+  {
+    "id": 315,
+    "domain": "reading_part_5_multiple_choice",
+    "front": "Two options seem plausible. How can the wording of the question stem separate them?",
+    "back": "Identify the exact target: reason, opinion, implication, purpose or detail. One option may summarise the topic accurately while failing to answer the requested relationship or attitude."
+  },
+  {
+    "id": 316,
+    "domain": "reading_part_5_multiple_choice",
+    "front": "When is close reading of only the target paragraph insufficient?",
+    "back": "When the question concerns the writer's overall view or a reference depends on an earlier claim. Use nearby context for local meaning, then check the wider argument so you do not mistake a temporary concession for the conclusion."
+  },
+  {
+    "id": 317,
+    "domain": "reading_part_5_multiple_choice",
+    "front": "What should a strong title question make you compare?",
+    "back": "Compare each title with the article's central concern, development and tone. A memorable example may occupy many lines yet remain secondary, while the best title accounts for the text as a whole."
+  },
+  {
+    "id": 318,
+    "domain": "reading_part_5_multiple_choice",
+    "front": "Why does the final paragraph deserve special attention in a question about the writer's view?",
+    "back": "It often resolves qualifications, states consequences or returns to the opening issue. The ending may reveal whether earlier praise was provisional and which point the writer ultimately wants readers to retain."
+  },
+  {
+    "id": 319,
+    "domain": "reading_part_5_multiple_choice",
+    "front": "How can selective detail reveal disapproval without an explicit negative adjective?",
+    "back": "A writer may foreground waste, delay and avoidable inconvenience while omitting any benefit. The cumulative choice of details frames the subject negatively even if no sentence directly says 'I disapprove'."
+  },
+  {
+    "id": 320,
+    "domain": "reading_part_5_multiple_choice",
+    "front": "A text quotes two experts with opposing views. How do quotation verbs help?",
+    "back": "Verbs such as 'notes', 'insists', 'concedes' and 'retorts' colour each contribution differently. They show the writer's framing, from neutral reporting to persistence, reluctant admission or sharp reply."
+  },
+  {
+    "id": 321,
+    "domain": "reading_part_5_multiple_choice",
+    "front": "What can a first-person anecdote achieve in an otherwise analytical article?",
+    "back": "It may establish the writer's authority, introduce the issue through experience or create rapport. Decide which function fits its position and the way the argument uses it afterwards."
+  },
+  {
+    "id": 322,
+    "domain": "reading_part_5_multiple_choice",
+    "front": "Why does a writer place a modest local project beside an ambitious national scheme?",
+    "back": "The comparison may expose a contrast in cost, scale, success or philosophy. Name the specific dimension supported by the passage instead of assuming that the larger scheme is automatically judged superior."
+  },
+  {
+    "id": 323,
+    "domain": "reading_part_5_multiple_choice",
+    "front": "What is the function of a counterargument introduced by 'Some will object that ...'?",
+    "back": "It anticipates resistance and gives the writer an opportunity to answer it. Whether the objection weakens the case depends on the response, so continue reading beyond the opposing claim."
+  },
+  {
+    "id": 324,
+    "domain": "reading_part_5_multiple_choice",
+    "front": "Quantifier check: the text says 'many', but an option says 'most'. Can you accept it?",
+    "back": "Not without numerical evidence. 'Many' indicates a substantial number but not necessarily more than half; 'most' does. Small shifts in quantity can make an otherwise attractive option inaccurate."
+  },
+  {
+    "id": 325,
+    "domain": "reading_part_5_multiple_choice",
+    "front": "Why can an option containing the passage's most distinctive phrase still be wrong?",
+    "back": "The option may recycle the phrase but attach it to a different cause, person or judgement. Treat shared wording as a location clue, then verify the complete proposition."
+  },
+  {
+    "id": 326,
+    "domain": "reading_part_5_multiple_choice",
+    "front": "Inference check: 'Mira packed the prototype away without showing the investors.' What is safely inferable?",
+    "back": "She decided not to present the prototype then. Her motive remains unknown: embarrassment, caution and lack of time are all possible. A valid inference stays within what the action supports."
+  },
+  {
+    "id": 327,
+    "domain": "reading_part_5_multiple_choice",
+    "front": "Tone check: 'The committee has produced yet another impeccably timed delay.' What attitude is implied?",
+    "back": "The writer is sarcastically critical. 'Impeccably timed' normally praises precision, but pairing it with 'yet another delay' reverses the praise and suggests a recurring failure."
+  },
+  {
+    "id": 328,
+    "domain": "reading_part_5_multiple_choice",
+    "front": "Purpose check: why might an author define a familiar term in an unfamiliar way?",
+    "back": "The redefinition can establish the precise sense needed for the argument and challenge ordinary assumptions. Later claims should be read using the author's stated meaning, not your everyday one."
+  },
+  {
+    "id": 329,
+    "domain": "reading_part_5_multiple_choice",
+    "front": "What is the Part 5 task in C2 Proficiency Reading and Use of English?",
+    "back": "You read one long text and answer six four-option multiple-choice questions. Questions test detail, opinion, attitude, implication, purpose and organisation, so every answer needs textual support."
+  },
+  {
+    "id": 330,
+    "domain": "reading_part_5_multiple_choice",
+    "front": "How should two-mark reading items affect your time decisions?",
+    "back": "Give them careful evidence checks, but do not let one uncertain item consume the section. Mark your best supported choice, continue, and revisit it after securing answers elsewhere."
+  },
+  {
+    "id": 331,
+    "domain": "listening_part_1_short_extracts",
+    "front": "A speaker says, 'Tuesday would be ideal, or rather, Wednesday.' Which day matters?",
+    "back": "Wednesday. 'Or rather' explicitly replaces the first idea. In listening tasks, corrections often place a plausible distractor immediately before the information you need."
+  },
+  {
+    "id": 332,
+    "domain": "listening_part_1_short_extracts",
+    "front": "What attitude is suggested by 'Well, I wouldn't go quite that far'?",
+    "back": "The speaker disagrees cautiously with an overstrong claim. The phrase softens correction, so an answer describing outright rejection would exaggerate the stance."
+  },
+  {
+    "id": 333,
+    "domain": "listening_part_1_short_extracts",
+    "front": "A reviewer says, 'The cast are excellent, even if the ending feels contrived.' What is the overall stance?",
+    "back": "Qualified approval. The reviewer values the performances while reserving criticism for the ending. Neither wholly enthusiastic nor generally negative captures the balance."
+  },
+  {
+    "id": 334,
+    "domain": "listening_part_1_short_extracts",
+    "front": "How might sarcasm alter the meaning of 'That was helpful'?",
+    "back": "Marked stress, a flat tone or context showing inconvenience can make the words mean the opposite. Combine delivery with events; vocabulary alone may falsely suggest gratitude."
+  },
+  {
+    "id": 335,
+    "domain": "listening_part_1_short_extracts",
+    "front": "Which clues distinguish nostalgia from simple happiness?",
+    "back": "Nostalgia combines affection with awareness that the remembered time has gone. Listen for reflective past references such as 'we used to' alongside warmth or gentle regret."
+  },
+  {
+    "id": 336,
+    "domain": "listening_part_1_short_extracts",
+    "front": "A speaker sighs, 'I suppose we'll just have to start again.' Which feeling is likely?",
+    "back": "Resignation. The speaker accepts an unwelcome necessity rather than expressing eagerness. The sigh and 'just have to' indicate limited choice."
+  },
+  {
+    "id": 337,
+    "domain": "listening_part_1_short_extracts",
+    "front": "What does a defensive speaker often do linguistically?",
+    "back": "They justify their conduct, reject blame or correct an implied accusation: 'Given what I knew then, it was reasonable.' The aim is self-protection, not neutral explanation."
+  },
+  {
+    "id": 338,
+    "domain": "listening_part_1_short_extracts",
+    "front": "A speaker repeats, 'They charged you how much?' What attitude can the repetition convey?",
+    "back": "Incredulity or shock. The echoed question challenges the amount as hard to believe; it is not necessarily a request caused by poor hearing."
+  },
+  {
+    "id": 339,
+    "domain": "listening_part_1_short_extracts",
+    "front": "What does a rueful tone combine?",
+    "back": "Regret with mild, often self-directed humour. 'I confidently took the wrong train again' may sound rueful if the speaker recognises the mistake without bitterness."
+  },
+  {
+    "id": 340,
+    "domain": "listening_part_1_short_extracts",
+    "front": "If a spokesperson is guarded, how are their answers likely to sound?",
+    "back": "Careful, limited and noncommittal. They may avoid firm predictions, qualify claims and decline details. Guarded speech signals caution about revealing too much, not necessarily dishonesty."
+  },
+  {
+    "id": 341,
+    "domain": "listening_part_1_short_extracts",
+    "front": "Purpose contrast: apology or excuse? 'I'm sorry I'm late; the buses were diverted.'",
+    "back": "The opening apologises, while the second clause explains the delay. If asked for the speaker's main purpose, weigh the situation and emphasis rather than labelling every reason an excuse."
+  },
+  {
+    "id": 342,
+    "domain": "listening_part_1_short_extracts",
+    "front": "What is a speaker doing when asking, 'But what evidence do we actually have?'",
+    "back": "They are challenging the basis of a claim. The question requests justification and expresses doubt, rather than merely inviting more factual detail."
+  },
+  {
+    "id": 343,
+    "domain": "listening_part_1_short_extracts",
+    "front": "Purpose check: 'Go on, submit the photograph. You've nothing to lose.'",
+    "back": "The speaker is encouraging or prompting action. The imperative and supporting reason aim to overcome the other person's hesitation."
+  },
+  {
+    "id": 344,
+    "domain": "listening_part_1_short_extracts",
+    "front": "A politician answers a cost question by discussing popularity. What communicative move is this?",
+    "back": "Deflection. The reply redirects attention to a safer topic without resolving the question asked. Distinguish deflecting from answering indirectly with relevant evidence."
+  },
+  {
+    "id": 345,
+    "domain": "listening_part_1_short_extracts",
+    "front": "Purpose check: 'I'd think twice before storing the files there.'",
+    "back": "The speaker is warning against a risky choice. The conditional form sounds less direct than 'Do not', but its purpose is still preventative advice."
+  },
+  {
+    "id": 346,
+    "domain": "listening_part_1_short_extracts",
+    "front": "What is the structure of Listening Part 1?",
+    "back": "You hear three unrelated short extracts. Each has two three-option multiple-choice questions, giving six questions altogether. Every extract is played twice."
+  },
+  {
+    "id": 347,
+    "domain": "listening_part_1_short_extracts",
+    "front": "Why should you treat the two questions on one Part 1 extract separately?",
+    "back": "They may target different speakers or different moments, such as purpose and attitude. Evidence for the first answer does not automatically determine the second."
+  },
+  {
+    "id": 348,
+    "domain": "listening_part_1_short_extracts",
+    "front": "What should your first hearing of a short extract establish?",
+    "back": "Build a broad map: who is speaking, the situation, the main point and any change of stance. This prevents one striking word from dominating your interpretation."
+  },
+  {
+    "id": 349,
+    "domain": "listening_part_1_short_extracts",
+    "front": "What is the best use of the second hearing in Part 1?",
+    "back": "Test the chosen option against exact evidence and inspect the tempting alternatives. Focus on the moment that expresses the required attitude, purpose or detail."
+  },
+  {
+    "id": 350,
+    "domain": "listening_part_1_short_extracts",
+    "front": "Distractor pattern: 'We considered Lyon, booked Lille, then switched to Rouen.' Which destination is final?",
+    "back": "Rouen. All three place names are audible, but the verbs mark stages in the decision. Follow the sequence to the completed choice."
+  },
+  {
+    "id": 351,
+    "domain": "listening_part_1_short_extracts",
+    "front": "How can a listening question confuse a cause with a trigger?",
+    "back": "A longstanding problem may cause a decision, while a recent event merely prompts its timing. Listen for distinctions such as 'had been considering' versus 'finally decided when'."
+  },
+  {
+    "id": 352,
+    "domain": "listening_part_1_short_extracts",
+    "front": "Which evidence helps identify the relationship between speakers?",
+    "back": "Notice shared knowledge, forms of address, requests and authority. 'Could you approve my leave?' suggests a workplace hierarchy, while specialist vocabulary alone does not reveal who supervises whom."
+  },
+  {
+    "id": 353,
+    "domain": "listening_part_1_short_extracts",
+    "front": "An option repeats a memorable noun from the recording. What must you check next?",
+    "back": "Check the proposition around that noun. The recording may mention it as a rejected idea, someone else's view or a past arrangement, while the answer describes the current conclusion."
+  },
+  {
+    "id": 354,
+    "domain": "listening_part_1_short_extracts",
+    "front": "Time-frame check: why do 'I was going to' and 'I ended up' matter?",
+    "back": "They separate intention from outcome. The plan after 'was going to' may be a distractor; 'ended up' normally introduces what actually happened."
+  },
+  {
+    "id": 355,
+    "domain": "listening_part_1_short_extracts",
+    "front": "What can a fall-rise intonation suggest when someone says 'It's useful'?",
+    "back": "It can imply reservation: useful, but not wholly satisfactory. Intonation leaves the thought open, so listen for a later qualification before choosing unreserved praise."
+  },
+  {
+    "id": 356,
+    "domain": "listening_part_1_short_extracts",
+    "front": "In 'I asked for the BLUE folder', what does contrastive stress imply?",
+    "back": "The colour corrects or distinguishes the requested folder from another one. Strong stress often carries the key contrast even when the surrounding words remain identical."
+  },
+  {
+    "id": 357,
+    "domain": "listening_part_1_short_extracts",
+    "front": "How should laughter be interpreted in a listening extract?",
+    "back": "Use context. It may show delight, embarrassment, disbelief or an attempt to soften criticism. Laughter is evidence about delivery, not a fixed emotion label."
+  },
+  {
+    "id": 358,
+    "domain": "listening_part_1_short_extracts",
+    "front": "What can repeated hesitation before a direct answer indicate?",
+    "back": "It may signal uncertainty, discomfort or reluctance to commit. Decide which interpretation fits the question and wording; pauses alone do not prove that the speaker lacks knowledge."
+  },
+  {
+    "id": 359,
+    "domain": "listening_part_1_short_extracts",
+    "front": "Discourse marker: what change can 'actually' introduce in speech?",
+    "back": "It often corrects an assumption or presents information contrary to expectation: 'I expected crowds; actually, it was deserted.' The clause after it usually deserves attention."
+  },
+  {
+    "id": 360,
+    "domain": "listening_part_1_short_extracts",
+    "front": "What does 'mind you' commonly signal after a criticism?",
+    "back": "A qualification or balancing point. 'The room was cramped. Mind you, the view was exceptional.' The speaker revises the overall impression without cancelling the criticism."
+  },
+  {
+    "id": 361,
+    "domain": "listening_part_1_short_extracts",
+    "front": "Why is information after 'anyway' often important?",
+    "back": "The speaker may close a digression and return to the main point or decision. Earlier details can be interesting yet irrelevant to the question's central focus."
+  },
+  {
+    "id": 362,
+    "domain": "listening_part_1_short_extracts",
+    "front": "What reasoning role does 'after all' usually introduce?",
+    "back": "It supplies a reason assumed to support the preceding claim. 'We can trust her; after all, she ran the previous trial' appeals to relevant experience as justification."
+  },
+  {
+    "id": 363,
+    "domain": "listening_part_1_short_extracts",
+    "front": "In conversation, what does 'if anything' often do?",
+    "back": "It strengthens a correction by proposing the opposite tendency: 'The journey wasn't tiring; if anything, it was relaxing.' An option about mild fatigue would miss the reversal."
+  },
+  {
+    "id": 364,
+    "domain": "listening_part_1_short_extracts",
+    "front": "What does 'for that matter' add to a spoken argument?",
+    "back": "It extends the point to another relevant case. 'I wouldn't lend him the car, or the bicycle for that matter' broadens the refusal rather than changing its reason."
+  },
+  {
+    "id": 365,
+    "domain": "listening_part_1_short_extracts",
+    "front": "How many gaps are there in C2 Proficiency Listening Part 2?",
+    "back": "There are nine sentence-completion questions based on one monologue. The answers follow the recording order, and the recording is heard twice."
+  },
+  {
+    "id": 366,
+    "domain": "listening_part_1_short_extracts",
+    "front": "Before Part 2 starts, what should you predict for each gap?",
+    "back": "Predict its grammatical type and likely meaning: perhaps a plural noun, measurement, place or descriptive word. Prediction gives you a listening target without forcing a guessed answer."
+  },
+  {
+    "id": 367,
+    "domain": "listening_part_1_short_extracts",
+    "front": "A Part 2 gap requires an unfamiliar surname. What features should you capture?",
+    "back": "Listen for the speaker spelling it, contrasting similar letters or repeating it. Write only the required name, and use the second hearing to verify every letter."
+  },
+  {
+    "id": 368,
+    "domain": "listening_part_1_short_extracts",
+    "front": "The printed sentence has 'several ___ were found'. What grammar clue does it give?",
+    "back": "The gap needs a plural countable noun that can be found. If you hear a singular form, check whether the speaker supplies a plural ending that is easy to miss."
+  },
+  {
+    "id": 369,
+    "domain": "listening_part_1_short_extracts",
+    "front": "Why must you inspect units printed beside a Part 2 gap?",
+    "back": "They determine what belongs in the answer. If 'kilometres' is already printed, enter the number only; repeating the unit may exceed the permitted answer or produce an ungrammatical sentence."
+  },
+  {
+    "id": 370,
+    "domain": "listening_part_1_short_extracts",
+    "front": "When might a Part 2 answer contain more than one word?",
+    "back": "A fixed name, compound term or short phrase may be required, such as 'solar panels'. Let the printed grammar and complete meaning decide; do not add explanatory words."
+  },
+  {
+    "id": 371,
+    "domain": "listening_part_1_short_extracts",
+    "front": "Part 2 correction: 'The depth was twelve, sorry, twenty metres.' What do you write?",
+    "back": "Write 20. The speaker explicitly repairs the first number, and 'metres' is already supplied in the sentence."
+  },
+  {
+    "id": 372,
+    "domain": "listening_part_1_short_extracts",
+    "front": "If you miss one Part 2 answer, why should you move on immediately?",
+    "back": "Answers occur in question order. Dwelling on one gap can make you miss the next. Leave a visible mark, follow the recording and recover the answer on the second hearing if possible."
+  },
+  {
+    "id": 373,
+    "domain": "listening_part_1_short_extracts",
+    "front": "What final check should every Part 2 completion pass?",
+    "back": "Read the whole printed sentence with your answer inserted. It must be grammatical, meaningful and consistent with what was said, including number and spelling."
+  },
+  {
+    "id": 374,
+    "domain": "listening_part_1_short_extracts",
+    "front": "Why is paraphrasing risky in sentence completion?",
+    "back": "The task expects the word or short phrase supplied by the recording. A synonym may preserve the general idea yet fail the official key or fit the surrounding grammar differently."
+  },
+  {
+    "id": 375,
+    "domain": "listening_part_1_short_extracts",
+    "front": "How should you use the second Part 2 hearing after filling every gap?",
+    "back": "Audit uncertain spellings, plural endings and corrections. Also confirm confident answers, since a familiar word heard early may have been replaced later."
+  },
+  {
+    "id": 376,
+    "domain": "listening_part_1_short_extracts",
+    "front": "What is tested in Listening Part 3?",
+    "back": "You hear a longer interview or discussion and answer five four-option multiple-choice questions. The task tests detailed understanding, opinions, attitudes and the development of ideas."
+  },
+  {
+    "id": 377,
+    "domain": "listening_part_1_short_extracts",
+    "front": "In a long interview, why should you note each questioner's topic shift?",
+    "back": "It helps you locate where one exam question ends and the next begins. A new topic or challenge often signals movement to the following item."
+  },
+  {
+    "id": 378,
+    "domain": "listening_part_1_short_extracts",
+    "front": "Two interviewees discuss the same proposal. What tracking habit prevents confusion?",
+    "back": "Keep a separate mental column for each voice: claim, reason and qualification. Agreement on one point does not mean their overall positions are identical."
+  },
+  {
+    "id": 379,
+    "domain": "listening_part_1_short_extracts",
+    "front": "How can reading Part 3 options before listening improve accuracy?",
+    "back": "Identify the contrast among them, such as motive, degree or outcome. Then listen for that distinction instead of trying to remember four complete sentences."
+  },
+  {
+    "id": 380,
+    "domain": "listening_part_1_short_extracts",
+    "front": "A guest begins doubtful but ends convinced. Which attitude should an option describe?",
+    "back": "Use the stage specified by the question. If it asks for the guest's eventual view, the concluding change overrides the initial doubt; otherwise, preserve the development."
+  },
+  {
+    "id": 381,
+    "domain": "listening_part_1_short_extracts",
+    "front": "Why can a correct specific detail still support the wrong Part 3 option?",
+    "back": "An option may embed the detail inside an inaccurate explanation of motive or consequence. Verify the whole claim, especially causal links, not just the fact you remember hearing."
+  },
+  {
+    "id": 382,
+    "domain": "listening_part_1_short_extracts",
+    "front": "Describe the task structure in the final listening section.",
+    "back": "You hear five short themed monologues and complete two multiple-matching tasks. Each task has five questions, so the part contributes ten questions."
+  },
+  {
+    "id": 383,
+    "domain": "listening_part_1_short_extracts",
+    "front": "Why can one Part 4 speaker receive different answers in the two tasks?",
+    "back": "The tasks test different dimensions, perhaps reason and feeling. The same monologue supplies separate evidence for each, so never copy an answer merely because it matched the speaker once."
+  },
+  {
+    "id": 384,
+    "domain": "listening_part_1_short_extracts",
+    "front": "How should you use unused options in Part 4 multiple matching?",
+    "back": "Treat them as deliberate distractors. Match every speaker from evidence first, then use elimination to review close choices. Do not force all options into use."
+  },
+  {
+    "id": 385,
+    "domain": "listening_part_1_short_extracts",
+    "front": "You lose your place during Part 4. What is the fastest recovery method?",
+    "back": "Listen for the next speaker change and resume with that numbered voice. Mark the missed item for the second hearing rather than chasing speech that has already passed."
+  },
+  {
+    "id": 386,
+    "domain": "reading_part_3_word_formation",
+    "front": "What must C2 Writing Part 1 do with the two source texts?",
+    "back": "Summarise and evaluate their key points, connect them, and develop a reasoned position in your own words."
+  },
+  {
+    "id": 387,
+    "domain": "reading_part_3_word_formation",
+    "front": "What is synthesis in the compulsory essay?",
+    "back": "Joining related ideas from both texts within one argument, rather than writing two isolated summaries."
+  },
+  {
+    "id": 388,
+    "domain": "reading_part_3_word_formation",
+    "front": "What turns summary into evaluation?",
+    "back": "Judging a claim against criteria such as evidence, assumptions, scope, practicality, limitations, or consequences."
+  },
+  {
+    "id": 389,
+    "domain": "reading_part_3_word_formation",
+    "front": "How long is the compulsory C2 essay?",
+    "back": "Write 240 to 280 words. Aim near the middle so that checking does not create a length problem."
+  },
+  {
+    "id": 390,
+    "domain": "reading_part_3_word_formation",
+    "front": "How long is a C2 Writing Part 2 response?",
+    "back": "Write 280 to 320 words and answer one task chosen from three."
+  },
+  {
+    "id": 391,
+    "domain": "reading_part_3_word_formation",
+    "front": "What are the four Writing subscales?",
+    "back": "Content, Communicative Achievement, Organisation, and Language. Each rewards a different part of successful communication."
+  },
+  {
+    "id": 392,
+    "domain": "reading_part_3_word_formation",
+    "front": "What does Content measure?",
+    "back": "Whether all required points are addressed accurately, fully, and relevantly for the task."
+  },
+  {
+    "id": 393,
+    "domain": "reading_part_3_word_formation",
+    "front": "What does Communicative Achievement measure?",
+    "back": "Whether the response uses the conventions, tone, and register needed for its purpose and reader."
+  },
+  {
+    "id": 394,
+    "domain": "reading_part_3_word_formation",
+    "front": "What does Organisation measure?",
+    "back": "Whether ideas are ordered, paragraphing is purposeful, and cohesion guides the reader without becoming mechanical."
+  },
+  {
+    "id": 395,
+    "domain": "reading_part_3_word_formation",
+    "front": "What does Language measure?",
+    "back": "The range, precision, flexibility, and control of vocabulary and grammar."
+  },
+  {
+    "id": 396,
+    "domain": "reading_part_3_word_formation",
+    "front": "Why should a source text's may not become will in a paraphrase?",
+    "back": "The change strengthens the claim and misrepresents the writer's degree of certainty."
+  },
+  {
+    "id": 397,
+    "domain": "reading_part_3_word_formation",
+    "front": "Give a useful synthesis frame.",
+    "back": "Both writers recognise X, but they differ over Y. Replace X and Y with the exact shared issue and disagreement."
+  },
+  {
+    "id": 398,
+    "domain": "reading_part_3_word_formation",
+    "front": "Give a useful evaluation frame.",
+    "back": "The argument is persuasive insofar as..., although it assumes that.... Complete both parts with specific reasoning."
+  },
+  {
+    "id": 399,
+    "domain": "reading_part_3_word_formation",
+    "front": "What should a Part 1 introduction establish?",
+    "back": "The shared issue and central tension, not merely the fact that two texts have been supplied."
+  },
+  {
+    "id": 400,
+    "domain": "reading_part_3_word_formation",
+    "front": "What should the Part 1 conclusion do?",
+    "back": "Reach a judgement that follows from the comparison and evaluation, without introducing a new main argument."
+  },
+  {
+    "id": 401,
+    "domain": "reading_part_3_word_formation",
+    "front": "Why plan source claim, support, limitation, and connection?",
+    "back": "The four notes protect accuracy and make the relationship between the texts visible before drafting."
+  },
+  {
+    "id": 402,
+    "domain": "reading_part_3_word_formation",
+    "front": "When may source wording be retained?",
+    "back": "Keep unavoidable technical terms, but paraphrase the surrounding grammar and vocabulary without changing meaning."
+  },
+  {
+    "id": 403,
+    "domain": "reading_part_3_word_formation",
+    "front": "What is the purpose of a C2 article opening?",
+    "back": "Engage its defined readership while clearly establishing the topic and direction."
+  },
+  {
+    "id": 404,
+    "domain": "reading_part_3_word_formation",
+    "front": "What should dominate a review: description or evaluation?",
+    "back": "Evaluation. Use selected descriptive evidence to justify a judgement and recommendation."
+  },
+  {
+    "id": 405,
+    "domain": "reading_part_3_word_formation",
+    "front": "How should findings and recommendations differ in a report?",
+    "back": "Findings state observed evidence neutrally; recommendations propose actions that answer those findings."
+  },
+  {
+    "id": 406,
+    "domain": "reading_part_3_word_formation",
+    "front": "What makes a formal request effective?",
+    "back": "It is courteous but precise, names the requested action, and gives any necessary deadline or reason."
+  },
+  {
+    "id": 407,
+    "domain": "reading_part_3_word_formation",
+    "front": "Why identify role, reader, and purpose before writing?",
+    "back": "Those three choices control tone, format, content selection, and the action expected from the reader."
+  },
+  {
+    "id": 408,
+    "domain": "reading_part_3_word_formation",
+    "front": "How can headings help a report?",
+    "back": "They let the reader retrieve findings and recommendations quickly, provided the headings describe real sections."
+  },
+  {
+    "id": 409,
+    "domain": "reading_part_3_word_formation",
+    "front": "What is a weak article ending?",
+    "back": "A final sentence that simply repeats the introduction without adding a judgement, implication, or invitation to reflect."
+  },
+  {
+    "id": 410,
+    "domain": "reading_part_3_word_formation",
+    "front": "Why tick task points during drafting?",
+    "back": "A polished response can still lose Content marks if one required point is missing or only mentioned superficially."
+  },
+  {
+    "id": 411,
+    "domain": "reading_part_3_word_formation",
+    "front": "What is controlled hedging in formal writing?",
+    "back": "Matching certainty to evidence with forms such as may, appears to, or is likely to, without making every claim vague."
+  },
+  {
+    "id": 412,
+    "domain": "reading_part_3_word_formation",
+    "front": "Why avoid a rare word used in the wrong collocation?",
+    "back": "Precision and naturalness matter more than display. An unsuitable word weakens meaning and control."
+  },
+  {
+    "id": 413,
+    "domain": "reading_part_3_word_formation",
+    "front": "How should examples function in an essay?",
+    "back": "They should test or clarify the argument, not replace reasoning or introduce an unrelated story."
+  },
+  {
+    "id": 414,
+    "domain": "reading_part_3_word_formation",
+    "front": "What is a useful paragraph-function check?",
+    "back": "Label each paragraph in six words. Repeated labels may reveal repetition; a missing evaluation label reveals imbalance."
+  },
+  {
+    "id": 415,
+    "domain": "reading_part_3_word_formation",
+    "front": "How much time can be reserved for checking each Writing answer?",
+    "back": "About five or six minutes is a practical target, adjusted through timed practice."
+  },
+  {
+    "id": 416,
+    "domain": "reading_part_3_word_formation",
+    "front": "What should the first editing pass check?",
+    "back": "Task fulfilment, reader, purpose, and source accuracy before small grammar errors."
+  },
+  {
+    "id": 417,
+    "domain": "reading_part_3_word_formation",
+    "front": "What should a language editing pass check?",
+    "back": "Sentence boundaries, agreement, articles, dependent prepositions, collocations, spelling, and unintended repetition."
+  },
+  {
+    "id": 418,
+    "domain": "reading_part_3_word_formation",
+    "front": "Why should cohesion not depend on Firstly and Secondly?",
+    "back": "C2 cohesion also comes from conceptual links, reference, repetition of key ideas, and logical paragraph movement."
+  },
+  {
+    "id": 419,
+    "domain": "reading_part_3_word_formation",
+    "front": "What distinguishes a report from an article?",
+    "back": "A report prioritises retrievable findings and recommendations; an article prioritises engagement and exploration for readers."
+  },
+  {
+    "id": 420,
+    "domain": "reading_part_3_word_formation",
+    "front": "What makes a recommendation in a review useful?",
+    "back": "It identifies who would benefit and explains why, rather than declaring the work simply good or bad."
+  },
+  {
+    "id": 421,
+    "domain": "reading_part_3_word_formation",
+    "front": "How can a complaint remain proportionate?",
+    "back": "State facts, explain the effect, request a reasonable remedy, and avoid unsupported emotional exaggeration."
+  },
+  {
+    "id": 422,
+    "domain": "reading_part_3_word_formation",
+    "front": "What is the danger of memorised model paragraphs?",
+    "back": "They may not answer the precise task, reader, or source ideas and can make organisation feel forced."
+  },
+  {
+    "id": 423,
+    "domain": "reading_part_3_word_formation",
+    "front": "How can you practise register shifts?",
+    "back": "Express the same message to a friend, an organiser, and a committee, then compare directness, vocabulary, and layout."
+  },
+  {
+    "id": 424,
+    "domain": "reading_part_3_word_formation",
+    "front": "What makes a C2 sentence complex successfully?",
+    "back": "Its structure clarifies a genuinely complex relationship. Complexity that hides the logic is not an advantage."
+  },
+  {
+    "id": 425,
+    "domain": "reading_part_3_word_formation",
+    "front": "Why read a completed answer aloud?",
+    "back": "It exposes missing words, overloaded sentences, awkward collocations, and an unnatural shift in tone."
+  },
+  {
+    "id": 426,
+    "domain": "reading_part_3_word_formation",
+    "front": "What is an unsupported evaluation?",
+    "back": "A judgement such as convincing or impractical with no stated criterion, evidence, or reasoning."
+  },
+  {
+    "id": 427,
+    "domain": "reading_part_3_word_formation",
+    "front": "How should a counterargument be used?",
+    "back": "Represent it fairly, test its force, and show how it modifies or fails to overturn the main position."
+  },
+  {
+    "id": 428,
+    "domain": "reading_part_3_word_formation",
+    "front": "What is false balance in an essay?",
+    "back": "Treating two views as equally strong merely because both were supplied, even when evaluation shows otherwise."
+  },
+  {
+    "id": 429,
+    "domain": "reading_part_3_word_formation",
+    "front": "What does concise writing protect?",
+    "back": "Clarity, room for evaluation, and time for checking. Concision means removing waste, not removing necessary reasoning."
+  },
+  {
+    "id": 430,
+    "domain": "reading_part_3_word_formation",
+    "front": "What final question checks the whole response?",
+    "back": "Would the intended reader understand the purpose, reasoning, and required next step without consulting the task sheet?"
+  },
+  {
+    "id": 431,
+    "domain": "listening_part_1_short_extracts",
+    "front": "What are the three C2 Speaking parts?",
+    "back": "Interview; collaborative task using visual material; individual long turns followed by discussion."
+  },
+  {
+    "id": 432,
+    "domain": "listening_part_1_short_extracts",
+    "front": "How long is C2 Speaking for a pair?",
+    "back": "About 16 minutes. A group of three takes about 24 minutes."
+  },
+  {
+    "id": 433,
+    "domain": "listening_part_1_short_extracts",
+    "front": "What does Interactive Communication reward?",
+    "back": "Initiating, responding, developing ideas, inviting a partner, and keeping joint talk productive."
+  },
+  {
+    "id": 434,
+    "domain": "listening_part_1_short_extracts",
+    "front": "Use receive, develop, return in interaction.",
+    "back": "Acknowledge the partner's idea, add a distinction or reason, then invite their response."
+  },
+  {
+    "id": 435,
+    "domain": "listening_part_1_short_extracts",
+    "front": "How can disagreement sound constructive?",
+    "back": "Target the idea: I see the attraction, although I am less convinced it would work long term."
+  },
+  {
+    "id": 436,
+    "domain": "listening_part_1_short_extracts",
+    "front": "What is the first stage of Speaking Part 2?",
+    "back": "Talk together for about one minute in response to a question about aspects of up to two pictures."
+  },
+  {
+    "id": 437,
+    "domain": "listening_part_1_short_extracts",
+    "front": "What follows the initial Part 2 response?",
+    "back": "A decision-making discussion with the other candidate based on the visual task."
+  },
+  {
+    "id": 438,
+    "domain": "listening_part_1_short_extracts",
+    "front": "Why establish criteria in a decision task?",
+    "back": "Shared criteria such as impact, cost, or reach make comparison meaningful and move the discussion forward."
+  },
+  {
+    "id": 439,
+    "domain": "listening_part_1_short_extracts",
+    "front": "What should picture description achieve?",
+    "back": "Provide brief evidence for interpretation. Do not describe details that do not answer the question."
+  },
+  {
+    "id": 440,
+    "domain": "listening_part_1_short_extracts",
+    "front": "Give three calibrated speculation forms.",
+    "back": "may well, appears to, and could be experiencing. They avoid presenting an unsupported guess as fact."
+  },
+  {
+    "id": 441,
+    "domain": "listening_part_1_short_extracts",
+    "front": "How long is each Part 3 long turn?",
+    "back": "About two minutes, followed by a brief comment from the other candidate."
+  },
+  {
+    "id": 442,
+    "domain": "listening_part_1_short_extracts",
+    "front": "What follows both Part 3 long turns?",
+    "back": "An examiner-led discussion lasting about six minutes for a pair."
+  },
+  {
+    "id": 443,
+    "domain": "listening_part_1_short_extracts",
+    "front": "Give a four-step long-turn structure.",
+    "back": "Frame the question, develop two connected ideas, consider a qualification, and reach a conclusion."
+  },
+  {
+    "id": 444,
+    "domain": "listening_part_1_short_extracts",
+    "front": "What is an empty agreement?",
+    "back": "Saying I agree without naming the point or adding a reason, implication, example, or distinction."
+  },
+  {
+    "id": 445,
+    "domain": "listening_part_1_short_extracts",
+    "front": "How should you comment on a partner's long turn?",
+    "back": "Select one main idea and respond briefly. Do not deliver a second long turn."
+  },
+  {
+    "id": 446,
+    "domain": "listening_part_1_short_extracts",
+    "front": "Why listen while the partner speaks?",
+    "back": "Their idea may require a comment and can provide a bridge into the later discussion."
+  },
+  {
+    "id": 447,
+    "domain": "listening_part_1_short_extracts",
+    "front": "What does Discourse Management reward?",
+    "back": "Relevant contributions of suitable length, logical development, cohesion, and clear organisation."
+  },
+  {
+    "id": 448,
+    "domain": "listening_part_1_short_extracts",
+    "front": "What does Pronunciation assess?",
+    "back": "Intelligibility and control of sounds, stress, rhythm, and intonation, not imitation of one accent."
+  },
+  {
+    "id": 449,
+    "domain": "listening_part_1_short_extracts",
+    "front": "What should you do if a word disappears?",
+    "back": "Paraphrase and continue. Sustained communication is better than silence while searching for one item."
+  },
+  {
+    "id": 450,
+    "domain": "listening_part_1_short_extracts",
+    "front": "How should you repair an error?",
+    "back": "Correct it briefly if needed and continue. Repeatedly restarting harms fluency and coherence."
+  },
+  {
+    "id": 451,
+    "domain": "listening_part_1_short_extracts",
+    "front": "What is a thought group?",
+    "back": "A spoken unit of meaning. Pausing between thought groups helps the listener follow complex ideas."
+  },
+  {
+    "id": 452,
+    "domain": "listening_part_1_short_extracts",
+    "front": "Why avoid a memorised Part 1 speech?",
+    "back": "The examiner's precise question may differ, and a rehearsed answer may sound irrelevant or inflexible."
+  },
+  {
+    "id": 453,
+    "domain": "listening_part_1_short_extracts",
+    "front": "How long should a developed Part 1 answer be?",
+    "back": "Long enough to answer, explain, and illustrate, but short enough to allow the next question."
+  },
+  {
+    "id": 454,
+    "domain": "listening_part_1_short_extracts",
+    "front": "What is a useful invitation to a partner?",
+    "back": "How far do you think that changes the decision? It requests evaluation, not a yes or no reply."
+  },
+  {
+    "id": 455,
+    "domain": "listening_part_1_short_extracts",
+    "front": "What is collaborative completion?",
+    "back": "Helping the pair reach a workable conclusion without dominating or forcing artificial agreement."
+  },
+  {
+    "id": 456,
+    "domain": "listening_part_1_short_extracts",
+    "front": "Can candidates disagree at the end of Part 2?",
+    "back": "Yes. The quality of discussion matters more than complete agreement, provided both engage with the decision."
+  },
+  {
+    "id": 457,
+    "domain": "listening_part_1_short_extracts",
+    "front": "How can contrastive stress help meaning?",
+    "back": "Stress the corrected or opposing word so the listener hears the distinction immediately."
+  },
+  {
+    "id": 458,
+    "domain": "listening_part_1_short_extracts",
+    "front": "What does Grammar and Vocabulary reward in Speaking?",
+    "back": "Range, flexibility, appropriacy, and control while expressing precise meanings spontaneously."
+  },
+  {
+    "id": 459,
+    "domain": "listening_part_1_short_extracts",
+    "front": "Why record answers from notes rather than scripts?",
+    "back": "Notes support structure while preserving spontaneous language and natural delivery."
+  },
+  {
+    "id": 460,
+    "domain": "listening_part_1_short_extracts",
+    "front": "What is a useful weekly speaking circuit?",
+    "back": "Short interviews, one collaborative task, one long turn, recording review, then a better repeat."
+  },
+  {
+    "id": 461,
+    "domain": "listening_part_1_short_extracts",
+    "front": "How should you handle an unclear instruction?",
+    "back": "Ask the interlocutor to repeat it rather than guessing the task and speaking irrelevantly."
+  },
+  {
+    "id": 462,
+    "domain": "listening_part_1_short_extracts",
+    "front": "What is over-description in Part 2?",
+    "back": "Naming visible details without interpreting them through the question or comparing their significance."
+  },
+  {
+    "id": 463,
+    "domain": "listening_part_1_short_extracts",
+    "front": "How can a partner's idea be developed?",
+    "back": "Add a cause, consequence, limitation, example, or alternative before returning the floor."
+  },
+  {
+    "id": 464,
+    "domain": "listening_part_1_short_extracts",
+    "front": "What shows C2 flexibility in discussion?",
+    "back": "Reframing a point, qualifying certainty, responding to challenge, and changing direction without losing coherence."
+  },
+  {
+    "id": 465,
+    "domain": "listening_part_1_short_extracts",
+    "front": "What is the best final speaking reminder?",
+    "back": "Answer the exact question, develop ideas clearly, and treat the other candidate as a partner."
+  },
+  {
+    "id": 466,
+    "domain": "reading_part_1_multiple_choice_cloze",
+    "front": "How long is Reading and Use of English?",
+    "back": "1 hour 30 minutes, with 7 parts and 53 questions."
+  },
+  {
+    "id": 467,
+    "domain": "reading_part_1_multiple_choice_cloze",
+    "front": "How many parts are in C2 Writing?",
+    "back": "Two: a compulsory essay and one task chosen from three."
+  },
+  {
+    "id": 468,
+    "domain": "reading_part_1_multiple_choice_cloze",
+    "front": "How long is the Writing paper?",
+    "back": "1 hour 30 minutes for both tasks."
+  },
+  {
+    "id": 469,
+    "domain": "reading_part_1_multiple_choice_cloze",
+    "front": "How long is the Listening paper?",
+    "back": "About 40 minutes, with 4 parts and 30 questions."
+  },
+  {
+    "id": 470,
+    "domain": "reading_part_1_multiple_choice_cloze",
+    "front": "How many times are Listening recordings heard?",
+    "back": "Twice. Use the first hearing to answer and the second to verify disputed evidence."
+  },
+  {
+    "id": 471,
+    "domain": "reading_part_1_multiple_choice_cloze",
+    "front": "How many parts are in C2 Speaking?",
+    "back": "Three, normally taken with one other candidate."
+  },
+  {
+    "id": 472,
+    "domain": "reading_part_1_multiple_choice_cloze",
+    "front": "How many questions are in Reading Part 1?",
+    "back": "Eight multiple-choice cloze questions, each with four options."
+  },
+  {
+    "id": 473,
+    "domain": "reading_part_1_multiple_choice_cloze",
+    "front": "How many gaps are in Reading Part 2?",
+    "back": "Eight open-cloze gaps, each requiring one word."
+  },
+  {
+    "id": 474,
+    "domain": "reading_part_1_multiple_choice_cloze",
+    "front": "How many items are in Reading Part 3?",
+    "back": "Eight word-formation items based on a gapped text."
+  },
+  {
+    "id": 475,
+    "domain": "reading_part_1_multiple_choice_cloze",
+    "front": "How many items are in Reading Part 4?",
+    "back": "Six key word transformations, worth up to two marks each."
+  },
+  {
+    "id": 476,
+    "domain": "reading_part_1_multiple_choice_cloze",
+    "front": "What is the Part 4 answer length?",
+    "back": "Three to eight words, including the unchanged key word."
+  },
+  {
+    "id": 477,
+    "domain": "reading_part_1_multiple_choice_cloze",
+    "front": "How many questions are in Reading Part 5?",
+    "back": "Six four-option multiple-choice questions based on a long text."
+  },
+  {
+    "id": 478,
+    "domain": "reading_part_1_multiple_choice_cloze",
+    "front": "How many questions are in Reading Part 6?",
+    "back": "Seven gapped-text questions, with one extra paragraph."
+  },
+  {
+    "id": 479,
+    "domain": "reading_part_1_multiple_choice_cloze",
+    "front": "How many questions are in Reading Part 7?",
+    "back": "Ten multiple-matching questions based on one or several texts."
+  },
+  {
+    "id": 480,
+    "domain": "reading_part_1_multiple_choice_cloze",
+    "front": "How many questions are in Listening Part 1?",
+    "back": "Six, based on three short unrelated recordings with three options per question."
+  },
+  {
+    "id": 481,
+    "domain": "reading_part_1_multiple_choice_cloze",
+    "front": "How many questions are in Listening Part 2?",
+    "back": "Nine sentence-completion questions based on a monologue or prompted monologue."
+  },
+  {
+    "id": 482,
+    "domain": "reading_part_1_multiple_choice_cloze",
+    "front": "How many questions are in Listening Part 3?",
+    "back": "Five four-option multiple-choice questions based on interacting speakers."
+  },
+  {
+    "id": 483,
+    "domain": "reading_part_1_multiple_choice_cloze",
+    "front": "How many questions are in Listening Part 4?",
+    "back": "Ten, formed by two five-item multiple-matching tasks."
+  },
+  {
+    "id": 484,
+    "domain": "reading_part_1_multiple_choice_cloze",
+    "front": "What score range certifies C2?",
+    "back": "Cambridge English Scale scores from 200 to 230 certify achievement at CEFR C2."
+  },
+  {
+    "id": 485,
+    "domain": "reading_part_1_multiple_choice_cloze",
+    "front": "What are the C2 grade bands?",
+    "back": "Grade C: 200 to 212; Grade B: 213 to 219; Grade A: 220 to 230."
+  },
+  {
+    "id": 486,
+    "domain": "reading_part_1_multiple_choice_cloze",
+    "front": "What does a score of 180 to 199 report?",
+    "back": "Performance at CEFR C1 rather than a C2 pass."
+  },
+  {
+    "id": 487,
+    "domain": "reading_part_1_multiple_choice_cloze",
+    "front": "How is the overall result calculated?",
+    "back": "Reading, Use of English, Writing, Listening, and Speaking scores are averaged with equal weighting."
+  },
+  {
+    "id": 488,
+    "domain": "reading_part_1_multiple_choice_cloze",
+    "front": "Are digital and paper exam task types different?",
+    "back": "No. Cambridge states that the content and scoring are the same, though the test experience differs."
+  },
+  {
+    "id": 489,
+    "domain": "reading_part_1_multiple_choice_cloze",
+    "front": "What is a useful Reading checkpoint?",
+    "back": "Use practised time checkpoints so one difficult part cannot consume the final checking period."
+  },
+  {
+    "id": 490,
+    "domain": "reading_part_1_multiple_choice_cloze",
+    "front": "Should an unanswered multiple-choice item remain blank?",
+    "back": "No. There is no benefit in leaving it blank; make the best evidence-based choice."
+  },
+  {
+    "id": 491,
+    "domain": "reading_part_1_multiple_choice_cloze",
+    "front": "What should happen after a missed Listening answer?",
+    "back": "Rejoin at the next item. Chasing the missed detail can cost several later marks."
+  },
+  {
+    "id": 492,
+    "domain": "reading_part_1_multiple_choice_cloze",
+    "front": "What should final-week practice target?",
+    "back": "Recent, diagnosed weaknesses rather than an attempt to relearn the whole language."
+  },
+  {
+    "id": 493,
+    "domain": "reading_part_1_multiple_choice_cloze",
+    "front": "What belongs in an exam-centre check?",
+    "back": "Venue, reporting time, identification, permitted materials, and the schedule for every paper."
+  },
+  {
+    "id": 494,
+    "domain": "reading_part_1_multiple_choice_cloze",
+    "front": "Why practise the intended paper or digital format?",
+    "back": "Navigation, typing, answer transfer, and annotation habits affect timing even when task content is identical."
+  },
+  {
+    "id": 495,
+    "domain": "reading_part_1_multiple_choice_cloze",
+    "front": "What is a useful morning warm-up?",
+    "back": "A short reading, two transformations, one essay outline, and one minute of speaking, without scoring yourself."
+  },
+  {
+    "id": 496,
+    "domain": "reading_part_1_multiple_choice_cloze",
+    "front": "What is a twenty-second anxiety reset?",
+    "back": "Release the shoulders, breathe out slowly, and name the next concrete action."
+  },
+  {
+    "id": 497,
+    "domain": "reading_part_1_multiple_choice_cloze",
+    "front": "Why avoid detailed answer comparisons between papers?",
+    "back": "They cannot change the completed paper and may drain attention needed for the next component."
+  },
+  {
+    "id": 498,
+    "domain": "reading_part_1_multiple_choice_cloze",
+    "front": "What five scores are reported?",
+    "back": "Reading, Use of English, Writing, Listening, and Speaking."
+  },
+  {
+    "id": 499,
+    "domain": "reading_part_1_multiple_choice_cloze",
+    "front": "Do C2 Proficiency results expire automatically?",
+    "back": "Cambridge states that the qualification itself does not expire, though institutions may set acceptance periods."
+  },
+  {
+    "id": 500,
+    "domain": "reading_part_1_multiple_choice_cloze",
+    "front": "What is the final exam-day principle?",
+    "back": "Protect time, follow practised methods, and make each answer from evidence rather than panic."
+  }
+]

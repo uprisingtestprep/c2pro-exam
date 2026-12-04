@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>C2 Proficiency Exam Simulator</title>
+<link rel="stylesheet" href="style.css" />
+</head>
+<body>
+<div id="gate">
+  <div class="gate-card">
+    <div class="badge">C2 Proficiency</div>
+    <h1>Exam Simulator</h1>
+    <p class="sub">1,000 practice items in the real exam formats, with Listening audio</p>
+    <input id="code" type="text" placeholder="Access code" autocomplete="off" spellcheck="false" maxlength="20" />
+    <button id="enter" class="btn primary">Start</button>
+    <p id="gate-err" class="err"></p>
+    <p class="fine">Uprising Test Prep. Independent practice material. Not produced or endorsed by Cambridge University Press &amp; Assessment.</p>
+  </div>
+</div>
+<div id="app" hidden>
+  <header class="bar">
+    <button id="home-btn" class="link">C2 Proficiency Simulator</button>
+    <div class="bar-mid" id="bar-mid"></div>
+    <div class="bar-right"><span id="timer"></span><button id="submit-btn" class="btn primary small" hidden>Submit</button></div>
+  </header>
+  <main id="main"></main>
+</div>
+<script src="tasks.js?v=20261204-2"></script>
+<script src="app.js?v=20261204-2"></script>
+</body>
+</html>
